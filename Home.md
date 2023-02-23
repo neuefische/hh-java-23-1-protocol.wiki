@@ -3,7 +3,7 @@ Welcome to the cgn-java-23-1 wiki!
 # Set up
 
 ## Java Course Roadmap
-![Java Course Roadmap](https://github.com/neuefische/hh-java-23-1/blob/main/Roadmap.png)
+![Java Course Roadmap](https://github.com/neuefische/hh-java-23-1-protocol/blob/main/Roadmap.png)
 
 ## **Code editor / SDK**
 - Intellij JDK
