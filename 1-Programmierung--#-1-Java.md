@@ -74,25 +74,6 @@ array[1] = 2
 array[2] = 3
 ```
 
-#### Multi-dimensional Array
-_**A multidimensional array is an array of arrays. Each element of a multidimensional array is an array itself.**_ e.g.:
-
-**3-dimensional array**
-```Java
-String[][][] data = new String[3][4][2];
-```
-
-Here, data is a 3d array that can hold a maximum of 24 (`3*4*2`) elements of type `String`.
-
-***
-
-### Cast 
- To cast is to interpret some value of a variable of some data type as another data type.
-
-`double Number = (int) 8.8` -- the variable "Number" gets a (casted) value 8.8 of type integer. The value will always be rounded down.
-
-
-
 ***
 
 
