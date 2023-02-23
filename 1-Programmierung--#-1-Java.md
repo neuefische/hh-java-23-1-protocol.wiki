@@ -4,12 +4,6 @@
 
 Java was created in 1995 by Oracle (started by Sun) on the basis of C++ in order to create a platform-agnostic programming language which would run similarly on different devices.
 
-**Platform agnosticism on Java example**
-- human code
-- javac compiler
-- byte code
-- Java Virtual Machine (JVM)
-- machine executes the code
 
 ### Variables
 **Think of variables as boxes to contain a value of a defined type**
