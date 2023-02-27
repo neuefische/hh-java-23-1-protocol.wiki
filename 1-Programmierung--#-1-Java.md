@@ -59,11 +59,6 @@ System.out.println(booleanTrue && booleanFalse) // is false
 * `<`       less than
 * `<=`      less than or equal to
 
-### String operators
-The bit (as a minimal computer data unit) can only have the condition of _**1**_ or _**0**_
-<br>
-_Data type `String` dynamically utilises maximal 16 bits (see [UTF-16](https://en.wikipedia.org/wiki/UTF-16)) to transcript it into a human letter or digit (for a higher level language)_
-
 ### Array
 An array is a data structure of multiple variables of the same type  <br>
 ```Java
@@ -79,20 +74,15 @@ array[2] = 3
 
 ## Hello World in Java
 To set up a new java project in IntelliJ IDEA follow these steps:
-- File - New Project
+- File - Empty Project
 - Enter name 
-- Select Maven
-- JDK (Java Developer Kit) - download for JDK at first 
 
 Newly started project contains a precoded method `main`
 ```Java
-package org.example; // - which directory is it to find
-
-public class Main { // - "file" Main 
+public class Main {
 
     // main method is regularly run on the start
-    public static void main(String[] args) { // String[] args - are the arguments (an Array of type String) 
-
+    public static void main(String[] args) { 
 
         // here is the playground
         
