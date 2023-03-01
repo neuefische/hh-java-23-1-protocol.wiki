@@ -1,7 +1,8 @@
 ## Switch 
 A Java switch case is like a multi-nested if statement. It's a jump instruction based on fixed values.
 
-```switch(i) {
+```
+switch(i) {
    // after the : comes what has to happen 
    case 1:
        System.out.println("a");
@@ -14,7 +15,8 @@ A Java switch case is like a multi-nested if statement. It's a jump instruction 
    default:
        System.out.println("z");
        break;
-}```
+}
+```
 
 Example: Write a code that tells you the menu of cafeteria based on the weekday.
 
