@@ -79,3 +79,22 @@ Tool zur Versionierung, das kolaboratives Coding ermöglicht.
 ### Links
 * [Java Standardbibliothek](https://docs.oracle.com/en/java/javase/19/docs/api/index.html)
 * [Java Scanner](https://falconbyte.net/java-scanner.php)
+
+----------------------------------------------------------------------------
+
+## [Java: Methoden](https://neuefische.github.io/hh-java-23-1-slides/1-Programmierung/4-Methoden/#1)
+Machen es möglich, einmal geschriebenen Code mehrfach zu verwenden und ihn zu strukturieren.
+
+
+## [GIT](https://neuefische.github.io/hh-java-23-1-slides/1-Programmierung/3-Git/)
+Tool zur Versionierung, das kolaboratives Coding ermöglicht.
+
+
+
+### Links
+* [Java Standardbibliothek](https://docs.oracle.com/en/java/javase/19/docs/api/index.html)
+* [Java Scanner](https://falconbyte.net/java-scanner.php)
+
+### Shortcuts
+* Code automatisch formatieren: <opt>Ctrl</opt> + <cmd>Alt</cmd> + <cmd>L</cmd>
+* 
