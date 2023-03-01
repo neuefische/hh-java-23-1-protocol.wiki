@@ -80,6 +80,8 @@ Tool zur Versionierung, das kolaboratives Coding ermöglicht.
 * [Java Standardbibliothek](https://docs.oracle.com/en/java/javase/19/docs/api/index.html)
 * [Java Scanner](https://falconbyte.net/java-scanner.php)
 
-### Shortcuts
-* Code automatisch formatieren (IntelliJ): <kbd>Opt</kbd> + <kbd>Cmd</kbd> + <kbd>L</kbd>
+### Shortcuts (IntelliJ)
+* Code automatisch formatieren: <kbd>Opt</kbd> + <kbd>Cmd</kbd> + <kbd>L</kbd>
 * ```System.out.println```: sout + <kbd>Enter</kbd>
+* ```public static void main(String[] args)```: main oder psvm + <kbd>Enter</kbd>
+* <kbd>Cmd</kbd> + <kbd>D</kbd>: Duplicate Codeline
