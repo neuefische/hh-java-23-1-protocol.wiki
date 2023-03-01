@@ -16,7 +16,7 @@ File -> new project -> from version control -> URL des GitHub Projekts eingeben 
 ### Kollaborateure einladen<br>
 in GitHub ins Repository gehen -> Settings (Zahnradsymbol) -> "Collaborators" --> hier Personen adden
 
-# Testen (in INtelliJ mit JUnit)
+# Testen (in IntelliJ mit JUnit)
 ### Test generieren:<br>
 * Innerhalb der Klasse die getestet wird rechts Mausklick -> “Generate” -> "Test" (wichtig, hier JUnit Version 5.8.1 wählen)
 * Test Class öffnet sich<br>
