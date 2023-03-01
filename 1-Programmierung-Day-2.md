@@ -96,5 +96,5 @@ Tool zur Versionierung, das kolaboratives Coding ermöglicht.
 * [Java Scanner](https://falconbyte.net/java-scanner.php)
 
 ### Shortcuts
-* Code automatisch formatieren: <opt>Ctrl</opt> + <cmd>Alt</cmd> + <cmd>L</cmd>
+* Code automatisch formatieren: <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>L</kbd>
 * 
