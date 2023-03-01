@@ -38,7 +38,7 @@ The servers on which software developers work mostly do not have a graphical use
 **Unix Syntax**
 ``<command> -- <option> <parameter>
 
-****commands
+### commands
 * ls
 * cd path/to/something
 * cd ...
@@ -54,7 +54,8 @@ The servers on which software developers work mostly do not have a graphical use
 ## Script
 A script is a file containing a sequence of commands that you can run to save you from constantly typing.
 
-editors: 
+****editors: 
+
 vim script.sh (opens script.sh with editor vim)
 nano script.sh (opens script.sh with editor nano)
 
