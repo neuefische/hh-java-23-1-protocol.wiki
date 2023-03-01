@@ -34,7 +34,7 @@ Bei Benennung der Testmethode "whenThen"-Formulierung verwenden
 * Talent-App
 
 # Test-Driven-Development
-neue Herangehensweise: zuerst Tests schreiben, dann erst Produktivcode erstellen
+neue Herangehensweise: zuerst Tests schreiben, dann erst Produktivcode erstellen (Test -> Methode)
 
 Vorteil: Code ist weniger fehleranfällig und "cleaner"
 
@@ -50,6 +50,8 @@ Workflow:
 * Schritte für 2. Testanforderung wiederholen
 * beim Anpassen der Methode Modulo-Operator verwenden (gibt den Restwert einer Division zurück)
 * Schritte für 3. und 4. Testanforderung wiederholen
+
+[Demo-Code "Fizzbuzz"](https://github.com/mboosch/JUnitTests-Demo)
 
 ## Bonus-Aufgabe: Methode "sumSquareOrSubstract"
 * [Musterlösung](https://github.com/Flooooooooooorian/hh-23-1-SumOrSquare)
