@@ -71,5 +71,5 @@ Tool zur Versionierung, das kolaboratives Coding ermöglicht.
 
 
 ### Links
-* [Java Standardbibliothek] (https://docs.oracle.com/en/java/javase/19/docs/api/index.html)
-* [Java Scanner] (https://falconbyte.net/java-scanner.php)
+* [Java Standardbibliothek](https://docs.oracle.com/en/java/javase/19/docs/api/index.html)
+* [Java Scanner](https://falconbyte.net/java-scanner.php)
