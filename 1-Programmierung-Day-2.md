@@ -45,16 +45,16 @@ The servers on which software developers work mostly do not have a graphical use
 ```
 
 ### commands
-* ls
-* cd path/to/something
-* cd ...
-* touch (creates an empty file)
-* echo "Hello" >> text.txt (creates a new file text.txt with the entry "Hello")
-* mkdir my-folder
-* rm -rf my-folder 
-* pwd   (print working directory, it's the directory in which the user is currently working in)
-* mv /home/user/text.txt /destination/ (moves text.txt from source folder to a destination folder)
-* mv text.txt text2.txt (renames text.txt into test2.txt)
+* `ls`
+* `cd path/to/something`
+* `cd ...`
+* `touch`creates an empty file
+* `echo "Hello" >> text.txt` creates a new file text.txt with the entry "Hello"
+* `mkdir my-folder`
+* `rm -rf my-folder`
+* `pwd` print working directory, it's the directory in which the user is currently working in
+* `mv /home/user/text.txt /destination/` moves text.txt from source folder to a destination folder
+* `mv text.txt text2.txt` renames text.txt into test2.txt
 
 
 ## Script
