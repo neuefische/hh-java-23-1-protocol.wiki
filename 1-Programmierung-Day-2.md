@@ -84,4 +84,6 @@ Tool zur Versionierung, das kolaboratives Coding ermöglicht.
 * Code automatisch formatieren: <kbd>Opt</kbd> + <kbd>Cmd</kbd> + <kbd>L</kbd>
 * ```System.out.println```: sout + <kbd>Enter</kbd>
 * ```public static void main(String[] args)```: main oder psvm + <kbd>Enter</kbd>
+
 * <kbd>Cmd</kbd> + <kbd>D</kbd>: Duplicate Codeline
+* <kbd>Shift</kbd> + <kbd>Opt</kbd> + <kbd>Arrow Up</kbd> : Move Codeline
