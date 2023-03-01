@@ -82,4 +82,4 @@ Tool zur Versionierung, das kolaboratives Coding ermöglicht.
 
 ### Shortcuts
 * Code automatisch formatieren (IntelliJ): <kbd>Opt</kbd> + <kbd>Cmd</kbd> + <kbd>L</kbd>
-* 'System.out.println': sout + <kbd>Enter</kbd>
+* ```System.out.println```: sout + <kbd>Enter</kbd>
