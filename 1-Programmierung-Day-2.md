@@ -20,7 +20,8 @@ switch(i) {
 
 Example: Write a code that tells you the menu of cafeteria based on the weekday.
 
-`int weekday = 1;
+```
+int weekday = 1;
 switch (weekday) {
   case 1:
   System.out.println ("Today we have ravioli.");
@@ -32,13 +33,16 @@ switch (weekday) {
   default:
   System.out.println ("Unfortunately, the cafeteria is closed today and there is nothing to eat.");
   break;
-}`
+}
+```
 
 ## Shell basics
 The servers on which software developers work mostly do not have a graphical user interface. Most software runs on a server and most servers run Linux. As a developer, you must therefore be able to operate Linux in the terminal.
 
 **Unix Syntax**
-``<command> -- <option> <parameter>
+```
+<command> -- <option> <parameter>
+```
 
 ### commands
 * ls
