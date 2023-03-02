@@ -28,6 +28,23 @@ Test ist aus drei Teilen aufgebaut:
 
 Bei Benennung der Testmethode "whenThen"-Formulierung verwenden
 
+### Beispiel Code Test: 
+
+``` 
+class MainTest{
+@Test
+void shouldReturnTrueWhenGivenAStringLongerThan20(){
+  _//Given_
+String longEnough = "This String will be longer than 20.";
+  _//When_
+boolean actual = Main.isLongerThan20(longEnough);
+  _//Then_
+assertEquals(true, actual);
+}
+}
+
+```
+
 # Student Service
 * Vorstellung Franz Wilhelmy (Ansprechpartner für alle nicht-fachlichen Fragen, Kontakt: slack, email)
 * Vorstellung Career Success Management (Valeria)
