@@ -36,10 +36,10 @@ class MainTest{
  void shouldReturnTrueWhenGivenAStringLongerThan20(){
     //Given
     String longEnough = "This String will be longer than 20.";
-     //When
-     boolean actual = Main.isLongerThan20(longEnough);
-     //Then
-     assertEquals(true, actual);
+    //When
+    boolean actual = Main.isLongerThan20(longEnough);
+    //Then
+    assertEquals(true, actual);
   }
 }
 
