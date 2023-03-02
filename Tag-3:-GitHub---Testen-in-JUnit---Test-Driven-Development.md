@@ -33,6 +33,11 @@ Bei Benennung der Testmethode "whenThen"-Formulierung verwenden
 * Vorstellung Career Success Management (Valeria)
 * Talent-App
 
+Links:
+* [Liste der Partnerunternehmen](https://docs.google.com/spreadsheets/d/1LGj3Hqu_b4GIfdWpvYAVcfaO4YD7oHBBqP4iv-tAqHQ/edit#gid=0)
+* [CSM_1.week.team.pdf](https://github.com/neuefische/hh-java-23-1-protocol/files/10869023/CSM_1.week.team.pdf)
+
+
 # Test-Driven-Development
 neue Herangehensweise: zuerst Tests schreiben, dann erst Produktivcode erstellen (Test -> Methode)
 
@@ -51,7 +56,7 @@ Workflow:
 * beim Anpassen der Methode Modulo-Operator verwenden (gibt den Restwert einer Division zurück)
 * Schritte für 3. und 4. Testanforderung wiederholen
 
-[Demo-Code "Fizzbuzz"](https://github.com/mboosch/JUnitTests-Demo)
+-> [Demo-Code "Fizzbuzz"](https://github.com/mboosch/JUnitTests-Demo)
 
 ## Bonus-Aufgabe: Methode "sumSquareOrSubstract"
 * [Musterlösung](https://github.com/Flooooooooooorian/hh-23-1-SumOrSquare)
