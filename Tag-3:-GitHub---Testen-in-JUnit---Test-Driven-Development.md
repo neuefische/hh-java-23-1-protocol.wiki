@@ -32,15 +32,15 @@ Bei Benennung der Testmethode "whenThen"-Formulierung verwenden
 
 ``` 
 class MainTest{
-@Test
-void shouldReturnTrueWhenGivenAStringLongerThan20(){
-  _//Given_
-String longEnough = "This String will be longer than 20.";
-  _//When_
-boolean actual = Main.isLongerThan20(longEnough);
-  _//Then_
-assertEquals(true, actual);
-}
+ @Test
+ void shouldReturnTrueWhenGivenAStringLongerThan20(){
+    //Given
+    String longEnough = "This String will be longer than 20.";
+     //When
+     boolean actual = Main.isLongerThan20(longEnough);
+     //Then
+     assertEquals(true, actual);
+  }
 }
 
 ```
