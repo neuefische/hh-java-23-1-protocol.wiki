@@ -88,3 +88,4 @@ Tool zur Versionierung, das kolaboratives Coding ermöglicht.
 * <kbd>Cmd</kbd> + <kbd>D</kbd>: Duplicate Codeline
 * <kbd>Shift</kbd> + <kbd>Opt</kbd> + <kbd>Arrow Up</kbd> : Move Codeline
 * <kbd>Cmd</kbd> + <kbd>N</kbd>: Generate Code
+* <kbd>Opt</kbd> + <kbd>Shift</kbd> + <kbd>7</kbd> : Backslash
