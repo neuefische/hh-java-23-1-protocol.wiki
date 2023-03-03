@@ -37,3 +37,34 @@ Rechtsklick auf den jeweiligen Ordner, dann unter git auf **add to gitignore**
 Um bei jedem git-push automatisch die Tests, die zu einer Methode gehören, laufen zu lassen, nutzen wir Github. 
 
 Wir wählen das jeweilige Repository aus und wählen unter **Actions** aus: **Java CI with Maven **
+
+WICHTIG:
+Unter on: soll nur push stehen
+
+Die Java-version muss 19 sein:
+-name: set up JDK 19 sowie
+java-version: '19'
+
+
+```
+name: Java CI with Maven
+
+on:
+  push
+
+jobs:
+  build:
+
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v3
+    - name: Set up JDK 19
+      uses: actions/setup-java@v3
+      with:
+        java-version: '19'
+        distribution: 'temurin'
+        cache: maven
+    - name: Build with Maven
+      run: mvn -B package --file pom.xml
+```
