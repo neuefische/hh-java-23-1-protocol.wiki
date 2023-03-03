@@ -30,6 +30,9 @@ Um Tests laufen zu lassen, brauchen wir das folgende PlugIn, das wir in unsere p
 ```
 Alternativ können Plugins über [mvnrepository.com](https://mvnrepository.com/open-source/maven-plugins) gesucht werden
 
+## target-Ordner und .idea-Ordner auf gitignore setzen
+Rechtsklick auf den jeweiligen Ordner, dann unter git auf **add to gitignore**
+
 ## Über Github Tests mit Maven automatisiert laufen lassen
 Um bei jedem git-push automatisch die Tests, die zu einer Methode gehören, laufen zu lassen, nutzen wir Github. 
 
