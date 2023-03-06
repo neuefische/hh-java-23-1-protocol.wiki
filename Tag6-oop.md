@@ -67,9 +67,7 @@ Die Parameter in der () werden direkt übernommen und müssen nicht extra über 
 ```
 Book noMansBook = new Book("Pumukel","12314","Haus");
 ```
-Pumuckel ist hier titel 
-12314 ist isbn und 
-Haus ist cover
+Pumuckel ist hier titel >> 12314 ist isbn >> Haus ist cover
 
 ### der Konstruktor
 
