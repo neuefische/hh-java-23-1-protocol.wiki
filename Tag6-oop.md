@@ -75,16 +75,15 @@ Pumuckel ist hier titel >> 12314 ist isbn >> Haus ist cover
 ist in der Klasse "Book" und wird wie folgt erstellt.
 
 ```
-private String titel;
+private String titel;    //Parameter
 private int isbn;
 
-// Default constructor
+// Default constructor. //Konstruktor ohne Parameter
 public Book() {
- super();
+ 
 }
 
-// Parameterized constructor
-public Person(String titel, int isbn) {
+public Person(String titel, int isbn) {     //Konstruktor mit Parameter
     this.titel = titel;
     this.isbn = isbn;
 }
