@@ -21,8 +21,8 @@ Beispiel:
 ### Wichtige Methoden
 | Funktion | Methode | Beispiel | 
 | ------------- | ------------- | ------------- |
-| Element hinzufügen | `add(INDEX, "ELEMENT")` | `liste.add(2, "Johann")` |
-| Element überschreiben | `set(INDEX, "ELEMENT")` |`liste.set(2, "Johannes")` |
+| Element hinzufügen | `add(INDEX, "VALUE")` | `liste.add(2, "Johann")` |
+| Element überschreiben | `set(INDEX, "VALUE")` |`liste.set(2, "Johannes")` |
 | Element ausgeben | `get(INDEX)` | `liste.get(2)` |
 | Element entfernen | `remove(INDEX)` | `liste.remove(2)` |
 | Anzahl der Elemente | `size()` | `liste.size()` |
@@ -57,6 +57,7 @@ Beispiel:
 ## HashSet
 - Erlaubt **keine** doppelten Elemente
 - Elemente werden **nicht in bestimmter Reihenfolge** gespeichert
+- Haben _keinen Index/Key_ whatever
 
 <pre>
 Set<<i>DATENTYP</i>> <i>VARIABLE</i> = new HashSet<>();
@@ -66,3 +67,19 @@ Beispiel:
 
 `Set<String> liste = new HashSet<>();`
 
+### Wichtige Methoden 
+| Funktion | Methode | Beispiel | 
+| ------------- | ------------- | ------------- |
+| Element hinzufügen | `add("VALUE")` |`liste.add("Johann")` |
+| Element entfernen | `remove("VALUE")` | `liste.remove("Johann")` |
+| Prüfen ob Element vorhanden | `contains("VALUE")` | `liste.contains("Johann")` |
+| Anzahl der Elemente | `size()` | `liste.size()` |
+| Entfernt alle Elemente | `clear()` | `liste.clear()` |
+
+## List vs. Map vs. Set
+| | List | Map | Set | 
+| ------------- | ------------- | ------------- | ------------- |
+| Sortiert | ✅ | ❌ | ❌ | 
+| Duplikate | ✅ | Key: ❌ Value: ✅ | ❌ | 
+| Zugriff | Index | Key | - |
+| Iterierbar | ✅ | ❌ | ✅ |  
