@@ -66,9 +66,9 @@ Kann aus der Variable,
 Die Parameter in der () werden direkt übernommen und müssen nicht extra über eine set-Methode aufgerufen werden.
 
 ```
-Book noMansBook = new Book("Pumukel","12314","Haus");
+Book noMansBook = new Book("Pumukl","12314","Haus");
 ```
-Pumuckel ist hier titel >> 12314 ist isbn >> Haus ist cover
+Pumuckl ist hier titel >> 12314 ist isbn >> Haus ist cover
 
 ### der Konstruktor
 
