@@ -16,9 +16,12 @@ ArrayList<String> liste = new ArrayList<String>();
 ### Wichtige Methoden 
 | Methode | Funktion |
 | ------------- | ------------- |
-| `liste.get`  | Element ausgeben  |
-| `liste.add(0, "ELEMENT")` | Element einfügen  |
-| `liste.set(0, "ELEMENT")` | Element bearbeiten  |
+| Element ausgeben | `liste.get(0)` |
+| Element einfügen | `liste.add(0, "ELEMENT")` |
+| Element überschreiben | `liste.set(0, "ELEMENT")` |
+| Element entfernen | `liste.remove(0, "ELEMENT")` |
+| Anzahl der Elemente | `liste.size()` |
+| Entfernt alle Elemente | `liste.remove()` |
 
 ## HashMap
 
