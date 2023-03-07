@@ -9,7 +9,16 @@ Hozan
 
 ## ArrayList
 
+```
+ArrayList<String> liste = new ArrayList<String>();
+```
 
+### Wichtige Methoden 
+| Methode | Funktion |
+| ------------- | ------------- |
+| `liste.get`  | Element ausgeben  |
+| `liste.add(0, "ELEMENT")` | Element einfügen  |
+| `liste.set(0, "ELEMENT")` | Element bearbeiten  |
 
 ## HashMap
 
