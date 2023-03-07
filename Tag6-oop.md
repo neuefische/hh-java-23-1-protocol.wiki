@@ -1,10 +1,11 @@
 # Objektorientierte Programmierung (OOP)
 
-### Was sind Objekte?
+
+### Ein Objekt erstellen
 Objekte bestehen aus Gemeinsamkeiten, wie z.B. ein Buch.
 Alle Bücher haben ein Cover, einen Titel, einen Autor, eine ISBN usw.
 
-Mit diesen Informationen können wir "Objekte" erstellen. 
+Mit diesen Informationen können wir "Objekte"(Class) erstellen. 
 
 Für ein Buch erstellen wir z.B. die Klasse "Book".
 und die Eigenschaften des Buches
@@ -38,7 +39,7 @@ public class Main {
 
 Da die Eigenschaften des Buches "Private" sind, benötigen wir in der Klasse "Book"
 
-eine Get- und eine Set-Methode
+eine Get- und eine Set-Methode (Getter und Setter)
 wenn wir z.B. "title" in die Datenbank bekommen und auch wieder ausgeben wollen.
 Dazu brauchen wir folgende zwei Methoden
 
