@@ -199,4 +199,6 @@ Nachdem die Eigenschaft ```animalSound``` in Klasse und Subklasse vorhanden ist,
 Pet pet = new Dog();
 System.out.println(pet.animalSound())
 ```
-In diesem Ausdruck stecken zwei verschiedene Klassen. Daher spricht man hier von ***Polymorphie***.
+Der tatsächliche Wert der Eigenschaft ```animalSound``` kommt aus der Klasse, deren Objekt mit dem Befehl ```new``` angelegt wurde (hier ```wuff```.
+
+Man spricht von ***Polymorphie***, da in dem Ausdruck zwei verschiedene Klassen stecken.
