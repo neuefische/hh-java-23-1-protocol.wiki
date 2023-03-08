@@ -1,6 +1,7 @@
 # Maven
 
 Maven hilft uns, den Aufbau unserer App zu automatisieren.
+[Folien zu Maven](https://neuefische.github.io/hh-java-23-1-slides/1-Programmierung/5-Maven/)
 
 ## Um Maven in IntelliJ zu nutzen: 
 * Wähle beim Anlegen eines neuen Projektes "New Project".
