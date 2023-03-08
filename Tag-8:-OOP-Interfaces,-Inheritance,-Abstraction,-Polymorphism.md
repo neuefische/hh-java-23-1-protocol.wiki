@@ -135,4 +135,22 @@ Dies führt dann die Methode `makeSound()` aus, so wie sie in der Klasse `Pet` d
 
 ## Abstraction
 
+In der Main lässt sich die (Super-)Klasse aufrufen und ein Objekt erstellen.
+Dieses Objekt beschreibt aber nur die übergeordnete Kategorie; in unserem Beispiel Pet und nicht Dog oder Cat.
+
+![image](https://user-images.githubusercontent.com/125737210/223812907-9faae920-cd32-45c7-8dd1-9b6c1d4fb956.png)
+
+Um diesen Konflikt zu verhindert, kann man Klassen **abstrahieren**.
+Dies erfolgt in der ersten Zeile des Codes vor dem Namen der Klasse.
+
+![image](https://user-images.githubusercontent.com/125737210/223814998-15e1f2a0-cdaf-43a7-82ed-299f13625408.png)
+
+Eine typische Fehlermeldung, wenn kein Objekt aus der Klasse mehr erstellt werden kann, wäre beispielsweise:
+
+
+***hallo
+
+
+
 ## Polymorphism
+
