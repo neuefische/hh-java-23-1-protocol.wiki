@@ -8,7 +8,7 @@ Attribute einer Klasse als `private` deklarieren z.B. Getter/Setter. Damit kümm
 
 ## Interface
 
-Interfaces sind Sammlungen von Funktionen (Methoden) die von anderen Klassen implementiert und verwendet werden können.
+Interfaces sind Sammlungen von Funktionen (Methoden) die von anderen Klassen implementiert und verwendet werden können. Sie können keine Attribute (Eigenschaften) enthalten. Sie werden häufig zur Vereinheitlichung verwendet.
 
 ### Erstellung
 In IntelliJ Rechtsklick auf den gewünschten Ordner --> New --> Java Class
@@ -19,10 +19,12 @@ Dann Interface wählen
 
 <img width="334" alt="Bildschirm­foto 2023-03-08 um 15 06 52" src="https://user-images.githubusercontent.com/116020765/223741033-c8d2a3d6-aeb1-4373-ab08-9abd8e341e8d.png">
 
+Konvention: Namen von Interfaces werden groß geschrieben und sollten auf ...able enden z.B. `Feedable`
+
 ### Methoden-Signaturen
 In Interfaces schreibt man lediglich Methoden-Signaturen
 
-z.B. 
+z.B. (in Interface Feedable)
 ```
 public void feed(int amount);
 ```
@@ -31,7 +33,7 @@ Da in einem Interface automatisch alle Methoden `public` sind kann dies auch weg
 void feed(int amount);
 ```
 
-### Implementierung
+### Implementierung des Interface
 Durch das Schlüsselwort `implements` gefolgt von dem Namen des Interfaces.
 
 z.B.
@@ -41,3 +43,27 @@ public class Pet implements Feedable {
     ...
 }
 ```
+
+### Implementierung der Methoden
+Implementiert eine Klasse ein Interface, so muss jede Methode in der Klasse überschrieben werden. Das `public` Schlüsselwort ist hier zwingend notwendig.
+
+z.B. (in Klasse Pet)
+
+```
+@Override
+public void feed(int amount) {
+    hungry = false;
+}
+```
+
+@Override zeigt an, dass die Methode an anderer Stelle definiert wurde.
+
+
+
+
+# Inheritance
+
+
+# Abstraction
+
+# Polymorphism
