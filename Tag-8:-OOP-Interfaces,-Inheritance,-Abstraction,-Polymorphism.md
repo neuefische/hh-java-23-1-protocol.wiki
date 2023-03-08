@@ -141,7 +141,7 @@ Dieses Objekt beschreibt aber nur die übergeordnete Kategorie; in unserem Beisp
 ![image](https://user-images.githubusercontent.com/125737210/223812907-9faae920-cd32-45c7-8dd1-9b6c1d4fb956.png)
 
 Um diesen Konflikt zu verhindern, kann man Klassen ***abstrahieren***.
-Dies erfolgt in der ersten Zeile des Codes vor dem Namen der Klasse mit dem Ausdruck ```abstract`
+Dies erfolgt in der ersten Zeile des Codes vor dem Namen der Klasse mit dem Ausdruck ```abstract```.
 
 ![image](https://user-images.githubusercontent.com/125737210/223814998-15e1f2a0-cdaf-43a7-82ed-299f13625408.png)
 
@@ -150,6 +150,11 @@ Eine typische ***Fehlermeldung***, wenn kein Objekt aus der Klasse mehr erstellt
 > _"java: Klasse ist abstrakt und kann nicht instanziert werden"_
 
 
+Ergänzend dazu kann innerhalb der abstrakten Klasse eine abstrakte Methode erstellt werden.
+Auch hier wird der Ausdruck ```abstract``` verwendet.
+Es wird ***nur der Body*** der Methode angelegt!
+
+![image](https://user-images.githubusercontent.com/125737210/223822956-e7f3fe20-fbc4-4b1e-aff4-5292c370fc73.png)
 
 
 
