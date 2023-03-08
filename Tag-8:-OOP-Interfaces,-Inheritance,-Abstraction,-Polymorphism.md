@@ -133,14 +133,14 @@ super.makeSound();
 Dies führt dann die Methode `makeSound()` aus, so wie sie in der Klasse `Pet` definiert ist.
 
 
-### Abstraction
+# Abstraction
 
 In der Main lässt sich die (Super-)Klasse aufrufen und ein Objekt erstellen.
 Dieses Objekt beschreibt aber nur die übergeordnete Kategorie; in unserem Beispiel Pet und nicht Dog oder Cat.
 
 ![image](https://user-images.githubusercontent.com/125737210/223812907-9faae920-cd32-45c7-8dd1-9b6c1d4fb956.png)
 
-# Abstraction in der (Super-)Klasse
+### Abstraction in der (Super-)Klasse
 
 Um diesen Konflikt zu verhindern, kann man Klassen ***abstrahieren***.
 Dies erfolgt in der ersten Zeile des Codes vor dem Namen der Klasse mit dem Ausdruck ```abstract```.
@@ -158,13 +158,13 @@ Es wird ***nur der Body*** der Methode angelegt!
 
 ![image](https://user-images.githubusercontent.com/125737210/223822956-e7f3fe20-fbc4-4b1e-aff4-5292c370fc73.png)
 
-# Aufruf in der (Sub-)Klasse
+### Aufruf in der (Sub-)Klasse
 
 Auf die abstrakte Methode aus der abstrahierten Klasse (in unserem Beispiel Pet) kann innerhalb der Subklassen (Cat und Dog) zugegriffen werden und ein Rückgabewert erstellt werden.
 
 ![image](https://user-images.githubusercontent.com/125737210/223823826-1b87138f-8312-43f4-8e1e-fc3d6b2684d9.png)
 
-# Übergeordnete Eigenschaft in der (Super-)Klasse erstellen
+### Übergeordnete Eigenschaft in der (Super-)Klasse erstellen
 
 In der übergeordneten Klasse kann eine Eigenschaft erstellt werden, die auf alle Subklassen zutrifft. Die enthaltenen Werte können sich unterscheiden. In unserem Beispiel wird in der Klasse ```Pet``` eine Variable erstellt mit:
 
@@ -187,5 +187,16 @@ Im Gesamtkontext stellt es sich wie folgt dar. ```animalSound``` ist nun über d
 <img width="1415" alt="Bildschirm­foto 2023-03-08 um 14 59 51" src="https://user-images.githubusercontent.com/125737210/223824691-2ecb815e-95f8-4259-8584-4b44a2aea867.png">
 
 
-## Polymorphism
+# Polymorphism
 
+In der Main Klasse kann nun ein neues Objekt (hier Dog) erstellt und dessen Eigenschaft (hier animalSound) angezeigt werden.
+
+![image](https://user-images.githubusercontent.com/125737210/223828545-ffddb59d-f94d-4c79-8abf-2cd8934c0d72.png)
+
+Nachdem die Eigenschaft ```animalSound``` in Klasse und Subklasse vorhanden ist, kann die Erstellung auch so erfolgen:
+
+```
+Pet pet = new Dog();
+System.out.println(pet.animalSound())
+```
+In diesem Ausdruck stecken zwei verschiedene Klassen. Daher spricht man hier von ***Polymorphie***.
