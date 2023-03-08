@@ -63,6 +63,15 @@ public void feed(int amount) {
 
 ## Inheritance
 
+Zu deutsch "Vererbung". Klassen können von anderen Klassen erben. Hierbei werden sowohl Methoden (Funktionen) als auch Attribute (Eigenschaften) vererbt.
+
+![Image not found](https://i.ibb.co/GJY066H/vehicle-class-diagram.png)
+
+**Vokabeln:**
+
+* Elternklasse / Parent Class / Superclass: Die Klasse die vererbt (s. Abb. Vehicle)
+* Kindklasse / Child Class / Subclass: Die Klasse die erbt (bzw. die Superclass erweitert) (s. Abb. Car, Airplane)
+
 
 ## Abstraction
 
