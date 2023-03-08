@@ -77,7 +77,7 @@ Beispiel:
 | Entfernt alle Elemente | `clear()` | `liste.clear()` |
 
 ## List vs. Map vs. Set
-| | List | Map | Set | 
+| | ArrayList | HashMap | HashSet | 
 | ------------- | ------------- | ------------- | ------------- |
 | Sortiert | ✅ | ❌ | ❌ | 
 | Duplikate | ✅ | Key: ❌ Value: ✅ | ❌ | 
