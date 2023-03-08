@@ -34,7 +34,7 @@ void feed(int amount);
 ```
 
 ### Implementierung des Interface
-Durch das Schlüsselwort `implements` gefolgt von dem Namen des Interfaces.
+Durch das Schlüsselwort `implements` gefolgt von dem Namen des Interfaces. Klassen können beliebig viele Interfaces implementieren.
 
 z.B.
 
@@ -63,6 +63,8 @@ public void feed(int amount) {
 
 ## Inheritance
 
+### Allgemeines
+
 Zu deutsch "Vererbung". Klassen können von anderen Klassen erben. Hierbei werden sowohl Methoden (Funktionen) als auch Attribute (Eigenschaften) vererbt.
 
 ![Image not found](https://i.ibb.co/GJY066H/vehicle-class-diagram.png)
@@ -71,6 +73,29 @@ Zu deutsch "Vererbung". Klassen können von anderen Klassen erben. Hierbei werde
 
 * Elternklasse / Parent Class / Superclass: Die Klasse die vererbt (s. Abb. Vehicle)
 * Kindklasse / Child Class / Subclass: Die Klasse die erbt (bzw. die Superclass erweitert) (s. Abb. Car, Airplane)
+
+Subclasses können nur von _einer_ anderen Superclass erben. Beliebig viele Subclasses können aber von einer Superclass erben.
+
+Eine Kindklasse hat nur eine Elternklasse. Eine Elternklasse hat beliebig viele Kindklassen.
+
+### Vererben (Erweitern)
+
+Die Vererbung gibt man in der Subclass an durch das Schlüsselwort `extends`
+
+z.B.
+
+```
+public class Dog extends Pet {
+    ...
+}
+```
+Hier erbt die Klasse `Dog` von der Klasse `Pet` und übernimmt somit automatisch alle Attribute und Methoden die in der Klasse `Pet`definiert wurden. Diese müssen also nicht mehr in der Klasse `Dog` wiederholt werden.
+
+Man kann allerdings die Klasse `Dog` um Attribute und Methoden erweitern die speziell auf Hunde zutreffen, nicht aber allgemein auf jede Art von Haustier.
+
+### private vs. protected
+
+Attribute die mit `private` in der Superclass deklariert wurden können nicht von der Subclass abgerufen werden. Hier benutzt man das Schlüsselwort `protected`
 
 
 ## Abstraction
