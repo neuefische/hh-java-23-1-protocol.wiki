@@ -195,10 +195,14 @@ In der Main Klasse kann nun ein neues Objekt (hier Dog) erstellt und dessen Eige
 
 Nachdem die Eigenschaft ```animalSound``` in Klasse und Subklasse vorhanden ist, kann die Erstellung auch so erfolgen:
 
-```
-Pet pet = new Dog();
-System.out.println(pet.animalSound())
-```
+![image](https://user-images.githubusercontent.com/125737210/223833210-3c73e1d9-d486-4101-ba81-66a81cfc9977.png)
+
 Der tatsächliche Wert der Eigenschaft ```animalSound``` kommt aus der Klasse, deren Objekt mit dem Befehl ```new``` angelegt wurde (hier ```wuff```.
 
 Man spricht von ***Polymorphie***, da in dem Ausdruck zwei verschiedene Klassen stecken.
+
+Ein weiteres Beispiel für Polymorphie ist folgendes, bei dem eine Variable vom Typ ```List``` erstellt wird, die eine ```ArrayList``` beinhaltet:
+
+![image](https://user-images.githubusercontent.com/125737210/223835204-4cbc3ee3-ee4a-489f-8ad2-87d492e2663a.png)
+
+
