@@ -8,7 +8,7 @@ Attribute einer Klasse als `private` deklarieren z.B. Getter/Setter. Damit kümm
 
 ## Interface
 
-Interfaces sind Sammlungen von Funktionen (Methoden) die von anderen Klassen implementiert und verwendet werden können. Sie können keine Attribute (Eigenschaften) enthalten. Sie werden häufig zur Vereinheitlichung verwendet.
+Interfaces sind Sammlungen von Funktionen (Methoden) die von anderen Klassen implementiert und verwendet werden können. Sie können _keine_ Attribute (Eigenschaften) enthalten. Sie werden häufig zur Vereinheitlichung verwendet.
 
 ### Erstellung
 In IntelliJ Rechtsklick auf den gewünschten Ordner --> New --> Java Class
