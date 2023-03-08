@@ -164,6 +164,9 @@ Auf die abstrakte Methode aus der abstrahierten Klasse (in unserem Beispiel Pet)
 
 ![image](https://user-images.githubusercontent.com/125737210/223823826-1b87138f-8312-43f4-8e1e-fc3d6b2684d9.png)
 
+
+# Polymorphism
+
 ### Übergeordnete Eigenschaft in der (Super-)Klasse erstellen
 
 In der übergeordneten Klasse kann eine Eigenschaft erstellt werden, die auf alle Subklassen zutrifft. Die enthaltenen Werte können sich unterscheiden. In unserem Beispiel wird in der Klasse ```Pet``` eine Variable erstellt mit:
@@ -187,7 +190,7 @@ Im Gesamtkontext stellt es sich wie folgt dar. ```animalSound``` ist nun über d
 <img width="1415" alt="Bildschirm­foto 2023-03-08 um 14 59 51" src="https://user-images.githubusercontent.com/125737210/223824691-2ecb815e-95f8-4259-8584-4b44a2aea867.png">
 
 
-# Polymorphism
+###Polymorpher Aufruf der übergeordneten Eigenschaft 
 
 In der Main Klasse kann nun ein neues Objekt (hier Dog) erstellt und dessen Eigenschaft (hier animalSound) angezeigt werden.
 
