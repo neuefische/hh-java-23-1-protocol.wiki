@@ -61,9 +61,9 @@ public void feed(int amount) {
 
 
 
-# Inheritance
+## Inheritance
 
 
-# Abstraction
+## Abstraction
 
-# Polymorphism
+## Polymorphism
