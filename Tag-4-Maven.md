@@ -46,6 +46,8 @@ Die Java-version muss 19 sein:
 -name: set up JDK 19 sowie
 java-version: '19'
 
+Lösche die Optionalen letzten Zeilen ganz unten
+
 
 ```
 name: Java CI with Maven
