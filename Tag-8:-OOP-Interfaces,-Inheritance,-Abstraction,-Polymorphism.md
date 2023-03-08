@@ -133,14 +133,14 @@ super.makeSound();
 Dies führt dann die Methode `makeSound()` aus, so wie sie in der Klasse `Pet` definiert ist.
 
 
-## Abstraction
+### Abstraction
 
 In der Main lässt sich die (Super-)Klasse aufrufen und ein Objekt erstellen.
 Dieses Objekt beschreibt aber nur die übergeordnete Kategorie; in unserem Beispiel Pet und nicht Dog oder Cat.
 
 ![image](https://user-images.githubusercontent.com/125737210/223812907-9faae920-cd32-45c7-8dd1-9b6c1d4fb956.png)
 
-## Abstraction in der (Super-)Klasse
+# Abstraction in der (Super-)Klasse
 
 Um diesen Konflikt zu verhindern, kann man Klassen ***abstrahieren***.
 Dies erfolgt in der ersten Zeile des Codes vor dem Namen der Klasse mit dem Ausdruck ```abstract```.
@@ -158,24 +158,26 @@ Es wird ***nur der Body*** der Methode angelegt!
 
 ![image](https://user-images.githubusercontent.com/125737210/223822956-e7f3fe20-fbc4-4b1e-aff4-5292c370fc73.png)
 
-## Aufruf in der (Sub-)Klasse
+# Aufruf in der (Sub-)Klasse
 
 Auf die abstrakte Methode aus der abstrahierten Klasse (in unserem Beispiel Pet) kann innerhalb der Subklassen (Cat und Dog) zugegriffen werden und ein Rückgabewert erstellt werden.
 
 ![image](https://user-images.githubusercontent.com/125737210/223823826-1b87138f-8312-43f4-8e1e-fc3d6b2684d9.png)
 
-## Übergeordnete Eigenschaft in der (Super-)Klasse erstellen
+# Übergeordnete Eigenschaft in der (Super-)Klasse erstellen
 
 In der übergeordneten Klasse kann eine Eigenschaft erstellt werden, die auf alle Subklassen zutrifft. Die enthaltenen Werte können sich unterscheiden. In unserem Beispiel wird in der Klasse ```Pet``` eine Variable erstellt mit:
 
-```public String animalSound(){
+```
+public String animalSound(){
 return "animal Sound";
 }
 ```
 
 In den Subklassen Cat bzw. Dog kann diese Eigenschaft ebenfalls aufgerufen und mit einem Return Wert zurückgegeben werden mit:
 
-```public String animalSound(){
+```
+public String animalSound(){
 return "miau";
 }
 ``` 
