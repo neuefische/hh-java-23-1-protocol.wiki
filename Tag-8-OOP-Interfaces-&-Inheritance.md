@@ -92,6 +92,8 @@ Eine Kindklasse hat nur eine Elternklasse. Eine Elternklasse hat beliebig viele 
 
 Eine Vererbung in Reihe ist auch möglich. Auch eine Elternklasse darf eine Elternklasse haben.
 
+Vererbung sollte nur dann verwendet werden wenn es logisch Sinn macht, nicht nur um Code zu sparen!
+
 ### Vererben (Erweitern)
 
 Die Vererbung gibt man in der Subclass an durch das Schlüsselwort `extends`
