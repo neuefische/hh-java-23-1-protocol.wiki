@@ -59,6 +59,18 @@ public void feed(int amount) {
 @Override zeigt an, dass die Methode an anderer Stelle definiert wurde.
 
 
+### Ausführung
+
+Man kann auch Variablen vom Typ eines Interface erstellen und ihnen ein Objekt zuweisen, dessen Klasse das Interface implementiert hat.
+
+z.B.
+
+```
+Feedable petOne = new Pet();
+```
+
+Einer Erstellung eines Objektes (Instanz) von einem Interface ist _NICHT_ möglich.
+
 
 
 ## Inheritance
