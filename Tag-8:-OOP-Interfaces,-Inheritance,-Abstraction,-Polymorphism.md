@@ -148,7 +148,7 @@ Dies erfolgt in der ersten Zeile des Codes vor dem Namen der Klasse.
 Eine typische Fehlermeldung, wenn kein Objekt aus der Klasse mehr erstellt werden kann, wäre beispielsweise:
 
 
-***hallo
+***hallo***
 
 
 
