@@ -209,3 +209,4 @@ Ein weiteres Beispiel für Polymorphie ist folgendes, bei dem eine Variable vom 
 ![image](https://user-images.githubusercontent.com/125737210/223835204-4cbc3ee3-ee4a-489f-8ad2-87d492e2663a.png)
 
 
+# Konstante static
