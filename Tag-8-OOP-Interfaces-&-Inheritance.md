@@ -69,7 +69,7 @@ z.B.
 Feedable petOne = new Pet();
 ```
 
-Einer Erstellung eines Objektes (Instanz) von einem Interface ist _NICHT_ möglich.
+Eine Erstellung eines Objektes (Instanz) von einem Interface ist _NICHT_ möglich.
 
 
 
@@ -77,7 +77,7 @@ Einer Erstellung eines Objektes (Instanz) von einem Interface ist _NICHT_ mögli
 
 ### Allgemeines
 
-Zu deutsch "Vererbung". Klassen können von anderen Klassen erben. Hierbei werden sowohl Methoden (Funktionen) als auch Attribute (Eigenschaften) vererbt.
+Zu deutsch "Vererbung". Klassen können von anderen Klassen erben. Hierbei werden sowohl Methoden (Funktionen) als auch Attribute (Eigenschaften) vererbt. Auch von der implementierte Interfaces werden vererbt.
 
 ![Image not found](https://i.ibb.co/GJY066H/vehicle-class-diagram.png)
 
@@ -89,6 +89,8 @@ Zu deutsch "Vererbung". Klassen können von anderen Klassen erben. Hierbei werde
 Subclasses können nur von _einer_ anderen Superclass erben. Beliebig viele Subclasses können aber von einer Superclass erben.
 
 Eine Kindklasse hat nur eine Elternklasse. Eine Elternklasse hat beliebig viele Kindklassen.
+
+Eine Vererbung in Reihe ist auch möglich. Auch eine Elternklasse darf eine Elternklasse haben.
 
 ### Vererben (Erweitern)
 
@@ -108,6 +110,25 @@ Man kann allerdings die Klasse `Dog` um Attribute und Methoden erweitern die spe
 ### private vs. protected
 
 Attribute die mit `private` in der Superclass deklariert wurden können nicht von der Subclass abgerufen werden. Hier benutzt man das Schlüsselwort `protected`
+
+### Konstruktor und Zugriff auf Superclass
+
+Auf den Konstruktor der Superclass kann man durch `super()` zugreifen. Dies sollte man auch so im Konstruktor der Subclass tun.
+
+z.B.
+```
+public Dog(String name, int age, String furColor) {
+    super(name, age);
+    this.furColor = furColor;
+}
+```
+Auch kann man durch `super` auf Methoden der Superclass zugreifen.
+
+z.B. (in Klasse Dog)
+```
+super.makeSound();
+```
+Dies führt dann die Methode `makeSound()` aus, so wie sie in der Klasse `Pet` definiert ist.
 
 
 ## Abstraction
