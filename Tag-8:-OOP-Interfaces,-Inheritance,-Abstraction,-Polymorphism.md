@@ -190,7 +190,7 @@ Im Gesamtkontext stellt es sich wie folgt dar. ```animalSound``` ist nun über d
 <img width="1415" alt="Bildschirm­foto 2023-03-08 um 14 59 51" src="https://user-images.githubusercontent.com/125737210/223824691-2ecb815e-95f8-4259-8584-4b44a2aea867.png">
 
 
-###Polymorpher Aufruf der übergeordneten Eigenschaft 
+### Polymorpher Aufruf der übergeordneten Eigenschaft
 
 In der Main Klasse kann nun ein neues Objekt (hier Dog) erstellt und dessen Eigenschaft (hier animalSound) angezeigt werden.
 
