@@ -154,7 +154,7 @@ Eine typische ***Fehlermeldung***, wenn kein Objekt aus der Klasse mehr erstellt
 
 Ergänzend dazu kann innerhalb der abstrakten Klasse eine abstrakte Methode erstellt werden.
 Auch hier wird der Ausdruck ```abstract``` verwendet.
-Es wird ***nur der Body*** der Methode angelegt!
+Es wird ***nur die Methodensignatur*** angelegt!
 
 ![image](https://user-images.githubusercontent.com/125737210/223822956-e7f3fe20-fbc4-4b1e-aff4-5292c370fc73.png)
 
