@@ -218,11 +218,17 @@ Legt man eine static Variable in der übergeordneten Klasse (hier Pet) an, ***ü
 
 Eine Änderung der static Variablen ist in der Main trotzdem möglich.
 
-![image](https://user-images.githubusercontent.com/125737210/223955469-3955bf81-1e90-4c83-86e5-be4017a268ac.png)
+<img width="242" alt="Bildschirm­foto 2023-03-09 um 08 47 24" src="https://user-images.githubusercontent.com/125737210/223956578-52f94f05-ec52-4976-b42e-7baddd7d2612.png">
 
 ### Speicherverhalten
-***Ohne*** den Zusatz ```static``` wird die Eigenschaft für ***jedes Objekt*** abgespeichert. 
+***Ohne*** den Zusatz ```static``` wird die Eigenschaft für ***jedes Objekt*** abgespeichert.
+***
+
 ***Mit*** dem Zusatz ```static``` wird nur einmal für die ganze Klasse (und Subklasse) abgespeichert.
+
+### Überschreiben verhindern
+Wenn das Überschreiben einer static Variable verhindert werden soll, kann die mit dem Zusatz ```final``` gesetzt werden.
+Die Schreibweise des Variablennamen sollte abgeändert werden in ***GROSSBUCHSTABEN***.
 
 ## Florians Weisheit des Tages
 > **_Haustiere muss man füttern, sonst sterben sie!_** 
