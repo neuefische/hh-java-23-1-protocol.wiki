@@ -169,7 +169,7 @@ Auf die abstrakte Methode aus der abstrahierten Klasse (in unserem Beispiel Pet)
 
 ### Übergeordnete Eigenschaft in der (Super-)Klasse erstellen
 
-In der übergeordneten Klasse kann eine Eigenschaft erstellt werden, die auf alle Subklassen zutrifft. Die enthaltenen Werte können sich unterscheiden. In unserem Beispiel wird in der Klasse ```Pet``` eine Variable erstellt mit:
+In der übergeordneten Klasse kann eine Methode erstellt werden, die auf alle Subklassen zutrifft. Die enthaltenen Werte können sich unterscheiden. In unserem Beispiel wird in der Klasse ```Pet``` eine Variable erstellt mit:
 
 ```
 public String animalSound(){
@@ -177,7 +177,7 @@ public String animalSound(){
 }
 ```
 
-In den Subklassen ```Cat``` bzw. ```Dog``` kann diese Eigenschaft ebenfalls aufgerufen und mit einem Return Wert zurückgegeben werden mit:
+In den Subklassen ```Cat``` bzw. ```Dog``` kann diese Methode ebenfalls aufgerufen und mit einem Return Wert zurückgegeben werden mit:
 
 ```
 public String animalSound(){
@@ -190,17 +190,17 @@ Im Gesamtkontext stellt es sich wie folgt dar. ```animalSound``` ist nun über d
 <img width="1415" alt="Bildschirm­foto 2023-03-08 um 14 59 51" src="https://user-images.githubusercontent.com/125737210/223824691-2ecb815e-95f8-4259-8584-4b44a2aea867.png">
 
 
-### Polymorpher Aufruf der übergeordneten Eigenschaft
+### Polymorpher Aufruf der übergeordneten Methode
 
-In der Main Klasse kann nun ein neues Objekt (hier Dog) erstellt und dessen Eigenschaft (hier animalSound) angezeigt werden.
+In der Main Klasse kann nun die in den Klassen vorhandenen Methode (hier animalSound) angezeigt werden.
 
 ![image](https://user-images.githubusercontent.com/125737210/223828545-ffddb59d-f94d-4c79-8abf-2cd8934c0d72.png)
 
-Nachdem die Eigenschaft ```animalSound``` in Klasse und Subklasse vorhanden ist, kann die Erstellung auch so erfolgen:
+Nachdem die Methode ```animalSound``` in Klasse und Subklasse vorhanden ist, kann die Erstellung auch so erfolgen:
 
 ![image](https://user-images.githubusercontent.com/125737210/223833210-3c73e1d9-d486-4101-ba81-66a81cfc9977.png)
 
-Der tatsächliche Wert der Eigenschaft ```animalSound``` kommt aus der Klasse, deren Objekt mit dem Befehl ```new``` angelegt wurde (hier ```wuff``` in der Klasse ```Dog```.
+Der tatsächliche Rückgabewert der Methode ```animalSound``` kommt aus der Klasse, deren Objekt mit dem Befehl ```new``` angelegt wurde (hier ```wuff``` in der Klasse ```Dog```.
 
 Man spricht von ***Polymorphie***, da in dem Ausdruck zwei verschiedene Klassen stecken.
 
