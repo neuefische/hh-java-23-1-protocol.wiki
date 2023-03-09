@@ -36,4 +36,18 @@ Wenn der Partner, mit dem man an einem Projekt zusammenarbeitet, dein Projekt (a
 
 ![Bildschirmfoto 2023-03-09 um 12 08 27](https://user-images.githubusercontent.com/126389179/224006439-5cf5c40b-b1e1-42e5-8c77-7346a938ac44.png)
 
+## Konflikte beheben
+
+Kommt es zu Konflikten beim Versuch beide Dateien miteinander zu verbinden, öffnet IntelliJ dieses Fenster, welches einem wiederum erlaubt entweder nur die eine Version zu übernehmen oder auch beide zu fusionieren. Des Weiteren kann man im mittigen Fenster die Version auch direkt bearbeiten. 
+
+
+![Bildschirmfoto 2023-03-09 um 12 40 19](https://user-images.githubusercontent.com/126389179/224014254-d92a2443-9d71-4559-b0c8-ca1ea180bb26.png)
+
+Durch das Kreuz sowie den Pfeil links und rechts, kann man die jeweilige Version direkt übernehmen oder auch ablehnen. Der kleine Zauberstab in der oberen Leiste hat die Funktion leichte Konflikte direkt automatisch zu beheben.
+
+![Kreuz und Pfeil](https://user-images.githubusercontent.com/126389179/224015052-fc7707ee-293a-45fc-85b7-8330e1444434.png)
+
+![Bildschirmfoto 2023-03-09 um 12 41 56](https://user-images.githubusercontent.com/126389179/224015080-31cf98f0-2596-48d7-817e-e2982c8aceaf.png)
+
+
 
