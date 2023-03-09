@@ -177,7 +177,7 @@ public String animalSound(){
 }
 ```
 
-In den Subklassen Cat bzw. Dog kann diese Eigenschaft ebenfalls aufgerufen und mit einem Return Wert zurückgegeben werden mit:
+In den Subklassen ```Cat``` bzw. ```Dog``` kann diese Eigenschaft ebenfalls aufgerufen und mit einem Return Wert zurückgegeben werden mit:
 
 ```
 public String animalSound(){
@@ -200,7 +200,7 @@ Nachdem die Eigenschaft ```animalSound``` in Klasse und Subklasse vorhanden ist,
 
 ![image](https://user-images.githubusercontent.com/125737210/223833210-3c73e1d9-d486-4101-ba81-66a81cfc9977.png)
 
-Der tatsächliche Wert der Eigenschaft ```animalSound``` kommt aus der Klasse, deren Objekt mit dem Befehl ```new``` angelegt wurde (hier ```wuff```.
+Der tatsächliche Wert der Eigenschaft ```animalSound``` kommt aus der Klasse, deren Objekt mit dem Befehl ```new``` angelegt wurde (hier ```wuff``` in der Klasse ```Dog```.
 
 Man spricht von ***Polymorphie***, da in dem Ausdruck zwei verschiedene Klassen stecken.
 
