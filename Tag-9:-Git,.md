@@ -1,6 +1,6 @@
 ##   Zusammenarbeiten mit Git
 
-Das, was wir uns gerade live angucken nennt man "HEAD". bei IntelliJ auch ersichtlich durch die gelbe Markierung. Main bezeichnet hierbei die Hauptversion (die immer einwandfrei sein sollte, da diese als Grundlage für die zukünftigen Branches fungiert). 
+Das, was wir uns gerade live angucken nennt man "HEAD". bei IntelliJ auch ersichtlich durch die gelbe Markierung. "main" bezeichnet hierbei die Hauptversion (die immer einwandfrei sein sollte, da diese als Grundlage für die zukünftigen Branches fungiert). 
 
 ![Bildschirmfoto 2023-03-09 um 10 23 54](https://user-images.githubusercontent.com/126389179/223977929-adb17a17-941f-4a4e-bfeb-405c70ec04ba.png)
 
@@ -20,5 +20,20 @@ Sind beide Branches erfolgreich miteinander verbunden worden, sieht das Ganze so
 
 ![Bildschirmfoto 2023-03-09 um 10 44 20](https://user-images.githubusercontent.com/126389179/223984225-817b897a-8185-4b9d-ad00-9f7c2666c693.png)
 
+Sobald man ein neues Feature erstellt hat, kann man dieses auf GitHub über "Pull Requests" mit der Main vergleichen und dies gleichzeitig veröffentlichen. 
+
+![Bildschirmfoto 2023-03-09 um 11 52 41](https://user-images.githubusercontent.com/126389179/224003468-09048311-1679-43fc-96c6-2fcff5b7e3c0.png)
+
+Wenn man dies erfolgreich geschafft hat, wird dies unter dem Überpunkt "Pull Requests" kurzfristig so angezeigt: 
+
+![Bildschirmfoto 2023-03-09 um 11 58 13](https://user-images.githubusercontent.com/126389179/224004419-b74b3c99-982a-4ba2-841c-57f4551e4ae5.png)
+
+und bei IntelliJ so: 
+
+![Bildschirmfoto 2023-03-09 um 12 00 16](https://user-images.githubusercontent.com/126389179/224004537-c17b98f1-5b29-473b-8a40-410a76fd41dc.png)
+
+Wenn der Partner, mit dem man an einem Projekt zusammenarbeitet, dein Projekt (aka Review) noch nicht bestätigt (approved) hat, erhält man diese Sicht: 
+
+![Bildschirmfoto 2023-03-09 um 12 08 27](https://user-images.githubusercontent.com/126389179/224006439-5cf5c40b-b1e1-42e5-8c77-7346a938ac44.png)
 
 
