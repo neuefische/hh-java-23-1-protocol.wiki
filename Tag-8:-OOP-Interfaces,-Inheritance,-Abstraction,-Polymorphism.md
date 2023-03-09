@@ -133,7 +133,7 @@ super.makeSound();
 Dies führt dann die Methode `makeSound()` aus, so wie sie in der Klasse `Pet` definiert ist.
 
 
-# Abstraction
+## Abstraction
 
 In der Main lässt sich die (Super-)Klasse aufrufen und ein Objekt erstellen.
 Dieses Objekt beschreibt aber nur die übergeordnete Kategorie; in unserem Beispiel Pet und nicht Dog oder Cat.
@@ -165,7 +165,7 @@ Auf die abstrakte Methode aus der abstrahierten Klasse (in unserem Beispiel Pet)
 ![image](https://user-images.githubusercontent.com/125737210/223823826-1b87138f-8312-43f4-8e1e-fc3d6b2684d9.png)
 
 
-# Polymorphism
+## Polymorphism
 
 ### Übergeordnete Eigenschaft in der (Super-)Klasse erstellen
 
@@ -209,4 +209,7 @@ Ein weiteres Beispiel für Polymorphie ist folgendes, bei dem eine Variable vom 
 ![image](https://user-images.githubusercontent.com/125737210/223835204-4cbc3ee3-ee4a-489f-8ad2-87d492e2663a.png)
 
 
-# Konstante static
+## Konstante static
+
+## Florians Weisheit des Tages
+> **_Haustiere muss man füttern, sonst sterben sie!_** 
