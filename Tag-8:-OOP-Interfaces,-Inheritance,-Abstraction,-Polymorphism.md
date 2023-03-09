@@ -211,5 +211,18 @@ Ein weiteres Beispiel für Polymorphie ist folgendes, bei dem eine Variable vom 
 
 ## Konstante static
 
+Das Attribut ```static``` vor einer Variablen besagt, dass diese Variable für ***alle Objekte gleich*** gesetzt wird.
+Legt man eine static Variable in der übergeordneten Klasse (hier Pet) an, ***überschreibt*** diese Variable die Werte in den Unterklassen.
+
+![image](https://user-images.githubusercontent.com/125737210/223954690-6246e699-874c-4f3d-9890-58f6a1451213.png)
+
+Eine Änderung der static Variablen ist in der Main trotzdem möglich.
+
+![image](https://user-images.githubusercontent.com/125737210/223955469-3955bf81-1e90-4c83-86e5-be4017a268ac.png)
+
+### Speicherverhalten
+***Ohne*** den Zusatz ```static``` wird die Eigenschaft für ***jedes Objekt*** abgespeichert. 
+***Mit*** dem Zusatz ```static``` wird nur einmal für die ganze Klasse (und Subklasse) abgespeichert.
+
 ## Florians Weisheit des Tages
 > **_Haustiere muss man füttern, sonst sterben sie!_** 
