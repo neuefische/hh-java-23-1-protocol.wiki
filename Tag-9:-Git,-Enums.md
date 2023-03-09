@@ -50,4 +50,101 @@ Durch das Kreuz sowie den Pfeil links und rechts, kann man die jeweilige Version
 ![Bildschirmfoto 2023-03-09 um 12 41 56](https://user-images.githubusercontent.com/126389179/224015080-31cf98f0-2596-48d7-817e-e2982c8aceaf.png)
 
 
+## Enum
+Enums werden verwendet um eine begrenzte Anzahl an Werten festzulegen.
+Diese Werte sind konstant, also nicht änderbar.
 
+
+**Erstellen von Enums**
+
+Um einen Enum zu erstellen wird das `enum` Keyword verwendet:
+```
+public enum EnumName {
+  // ...
+}
+```
+
+Innerhalb der geschweiften Klammern werden die einzelnen Werte definiert.
+Diese müssen mit einem Komma separiert werden:
+```
+public enum EnumName {
+  VALUE_A,
+  VALUE_B,
+  VALUE_C
+}
+```
+
+Ein konkreter Wert eines Enums kann wie folgt einer Variablen zugewiesen werden:
+```
+EnumName variablenName = EnumName.VALUE_A
+```
+
+Innerhalb des Enums können weitere Variablen angelegt werden. Diese Variable wird jedem Enum-Value als Instanz-Variable zugewiesen.
+Jeder Enum-Value hat also 'seinen eigenen Wert'. Es ist darauf zu achten, dass das letzte Enum-Value mit einem Strichpunkt `;` abschließt.
+Um die Instanz-Variable zu nutzen, muss diese wie folgt angelegt werden:
+```
+public enum EnumName {
+  VALUE_A,
+  VALUE_B,
+  VALUE_C;
+
+  // Instanz-Variable
+  private String additionalInfo;
+}
+```
+
+Darüber hinaus muss die Instanzvariable über einen Konstruktor initialisiert werden.
+Dieser ist per default private. Das `private` Keyword wird nicht benötigt:
+```
+public enum EnumName {
+  VALUE_A,
+  VALUE_B,
+  VALUE_C;
+
+  private String additionalInfo;
+
+  // Konstruktor
+  EnumName(String info) {
+    additionalInfo = info;
+  }
+}
+```
+
+Im letzten Schritt werden dem Enum-Value runde Klammern `()` hinzugefügt. Innerhalb dieser wird der entsprechende Wert festgelegt:
+```
+public enum EnumName {
+  VALUE_A("A"),
+  VALUE_B("B"),
+  VALUE_C("C");
+
+  private String additionalInfo;
+
+  // Konstruktor
+  EnumName(String info) {
+    additionalInfo = info;
+  }
+}
+```
+
+**Nutzung von Enums am Beispiel einer Getränkebestellung**
+
+Angenommen bei einer Getränkebestellung wird die Menge in Milliliter an eine Methode übergeben.
+Hierbei kann es beim Aufruf zu Fehlern kommen:
+<img width="780" alt="Enum1" src="https://user-images.githubusercontent.com/90548830/224121149-ae87225a-4ef4-4990-ae4c-77b3fa9b8961.png">
+
+Um dies zu verhindern kann ein Enum mit festen Werten definiert werden.
+Dieser Enum enthält zu den Enum-Values noch die Menge in Millilitern:
+<img width="239" alt="Enum2" src="https://user-images.githubusercontent.com/90548830/224122282-87abbaf9-8ed3-4f36-8598-5af076a0d102.png">
+
+Bei der Verwendung kann nun auf den festgelegten Wert "inMl" zurückgegriffen werden. Undefinierte Werte sind nicht möglich:
+<img width="506" alt="Enum3" src="https://user-images.githubusercontent.com/90548830/224122673-7838c11c-8792-439c-936b-35f279d39226.png">
+
+Auch beim Aufruf der Methode können nur noch die definierten Werte ausgewählt werden:
+
+<img width="364" alt="Enum4" src="https://user-images.githubusercontent.com/90548830/224124701-f9072ffa-25ea-468d-9f00-09551e3e3022.png">
+
+
+**Weiterführende Links**
+
+* [Java Docs](https://docs.oracle.com/javase/tutorial/java/javaOO/enum.html)
+* [W3 schools](https://www.w3schools.com/java/java_enums.asp)
