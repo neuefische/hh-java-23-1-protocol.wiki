@@ -173,7 +173,7 @@ In der übergeordneten Klasse kann eine Eigenschaft erstellt werden, die auf all
 
 ```
 public String animalSound(){
-return "animal Sound";
+    return "animal Sound";
 }
 ```
 
@@ -181,7 +181,7 @@ In den Subklassen Cat bzw. Dog kann diese Eigenschaft ebenfalls aufgerufen und m
 
 ```
 public String animalSound(){
-return "miau";
+    return "miau";
 }
 ``` 
 
