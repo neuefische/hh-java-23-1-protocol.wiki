@@ -209,9 +209,9 @@ Ein weiteres Beispiel für Polymorphie ist folgendes, bei dem eine Variable vom 
 ![image](https://user-images.githubusercontent.com/125737210/223835204-4cbc3ee3-ee4a-489f-8ad2-87d492e2663a.png)
 
 
-## Konstante static
+## static & final
 
-Das Attribut ```static``` vor einer Variablen besagt, dass diese Variable für ***alle Objekte gleich*** gesetzt wird.
+Das Keyword ```static``` vor einer Variablen (oder Methode/Klasse) besagt, dass diese Variable für ***alle Objekte gleich*** gesetzt wird.
 Legt man eine static Variable in der übergeordneten Klasse (hier Pet) an, ***überschreibt*** diese Variable die Werte in den Unterklassen.
 
 ![image](https://user-images.githubusercontent.com/125737210/223954690-6246e699-874c-4f3d-9890-58f6a1451213.png)
