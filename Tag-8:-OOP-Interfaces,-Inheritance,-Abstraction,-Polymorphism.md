@@ -227,8 +227,11 @@ Eine Änderung der static Variablen ist in der Main trotzdem möglich.
 ***Mit*** dem Zusatz ```static``` wird nur einmal für die ganze Klasse (und Subklasse) abgespeichert.
 
 ### Überschreiben verhindern
-Wenn das Überschreiben einer static Variable verhindert werden soll, kann die mit dem Zusatz ```final``` gesetzt werden.
+Wenn das Überschreiben einer static Variable verhindert werden soll, kann dies mit dem Zusatz ```final``` gesetzt werden.
 Die Schreibweise des Variablennamen sollte abgeändert werden in ***GROSSBUCHSTABEN***.
+
+<img width="242" alt="Bildschirm­foto 2023-03-08 um 16 17 13" src="https://user-images.githubusercontent.com/125737210/223957536-b3983cfd-8297-497c-a30e-4fff2c291421.png">
+
 
 ## Florians Weisheit des Tages
 > **_Haustiere muss man füttern, sonst sterben sie!_** 
