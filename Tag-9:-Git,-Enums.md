@@ -113,17 +113,42 @@ public enum EnumName {
 Im letzten Schritt werden dem Enum-Value runde Klammern `()` hinzugefügt. Innerhalb dieser wird der entsprechende Wert festgelegt:
 ```
 public enum EnumName {
+  // Values mit Konstruktoraufruf
   VALUE_A("A"),
   VALUE_B("B"),
   VALUE_C("C");
 
   private String additionalInfo;
 
-  // Konstruktor
   EnumName(String info) {
     additionalInfo = info;
   }
 }
+```
+
+Um von außen auf die Instanz-Variable zugreifen zu können muss ein Getter implementiert werden:
+```
+public enum EnumName {
+  VALUE_A("A"),
+  VALUE_B("B"),
+  VALUE_C("C");
+
+  private String additionalInfo;
+
+  EnumName(String info) {
+    additionalInfo = info;
+  }
+
+  // Getter
+  public String getAdditionalInfo() {
+    return additionalInfo;
+  }
+}
+```
+
+Der Zugriff auf die Instanz-Variable wird wie folgt erstellt:
+```
+String info = EnumName.VALUE_A.getAdditionalInfo();
 ```
 
 **Nutzung von Enums am Beispiel einer Getränkebestellung**
