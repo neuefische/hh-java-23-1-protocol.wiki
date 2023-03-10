@@ -130,13 +130,16 @@ public enum EnumName {
 
 Angenommen bei einer Getränkebestellung wird die Menge in Milliliter an eine Methode übergeben.
 Hierbei kann es beim Aufruf zu Fehlern kommen:
+
 <img width="780" alt="Enum1" src="https://user-images.githubusercontent.com/90548830/224121149-ae87225a-4ef4-4990-ae4c-77b3fa9b8961.png">
 
 Um dies zu verhindern kann ein Enum mit festen Werten definiert werden.
 Dieser Enum enthält zu den Enum-Values noch die Menge in Millilitern:
+
 <img width="239" alt="Enum2" src="https://user-images.githubusercontent.com/90548830/224122282-87abbaf9-8ed3-4f36-8598-5af076a0d102.png">
 
 Bei der Verwendung kann nun auf den festgelegten Wert "inMl" zurückgegriffen werden. Undefinierte Werte sind nicht möglich:
+
 <img width="506" alt="Enum3" src="https://user-images.githubusercontent.com/90548830/224122673-7838c11c-8792-439c-936b-35f279d39226.png">
 
 Auch beim Aufruf der Methode können nur noch die definierten Werte ausgewählt werden:
