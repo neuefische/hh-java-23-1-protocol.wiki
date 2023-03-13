@@ -89,8 +89,22 @@ public class TestController {
 Wir können dann über den Localhost:8080 und dem entsprechenden Mapping das Programm sehen:
 
 ![image](https://user-images.githubusercontent.com/126198310/224707221-15d5fd85-8466-4131-92ed-392a50a06a8c.png)
+Wenn wir einen Schritt weitergehen und die Aufgabe Ordersystem zu einer Web-Applikation erweitern, hätten wir folgende REST-Controller-Klasse, die für das Mapping zuständig ist:
+
+<img width="1002" alt="ShopController" src="https://user-images.githubusercontent.com/34012242/224849740-61cf2a24-d65d-4ad0-af37-cd07c1d30632.png">
+
+Schicken wir ein Get-Request bei **Postman** mit folgender URL **http://localhost:8080/api/products** erhalten solch eine Antwort in JSON-Format.
+
+ 
 
 
+Mit der Annotation @PathVariable können spezifische Get Anfragen gestellt werden. Die Annotation wird vor einem Parameter eingesetzt.
+```
+@GetMapping("/products/{id}")           
+    public Product getProducts(@PathVariable String id) {
+        return shopService.getProduct(id);
+    }
+```
 
 
 
