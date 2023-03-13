@@ -32,7 +32,7 @@ JSON ist ein Datenformat in einer einfachen lesbaren Textform für den Datenaust
 ## Postman
 
 Mit Postman kann man unter anderem APIs testen. APIs sind Programmierschnittstellen, mit denen man mit externen Systemen interagieren kann.
-Anhang der Rick und Morty API kann man Abfragen testen. 
+Anhand der Rick und Morty API kann man Abfragen testen. 
 Für die Abfrage brauchen wir den entsprechenden Link.
 
 Wir können links neben der URL unsere HTTP Methode auswählen und darunter die Parameter eingeben:
@@ -53,33 +53,36 @@ Auf der Seite https://start.spring.io können wir neue Projekte aufsetzen. In In
 Anhand **@RequestMapping**  können wir dann einen Path eingeben. Wir können dann unter **Localhost:8080** unseren Code sehen. Wir müssen hier lediglich die URL ergänzen mit dem Teil, welches wir in **@GetMapping** definiert haben:
 
 ```
-package de.neuefische.hhjava231spring;
+package com.example.demo;
+
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@RequestMapping("/greetings")
-public class GreetingsController {
+@RequestMapping("/test")
+public class TestController {
 
     @GetMapping("/de")
     public String getGreetings() {
-        return "Hallo!";
+        return "Hello World!";
     }
 
-    @GetMapping("/en")
-    public String getGreetingsInEnglish() {
-        return "Hello!";
-    }
+
+
 
 }
+
 
 ```
 
 
+Wir können dann über den Localhost:8080 und dem entsprechenden Mapping das Programm sehen:
+
+![image](https://user-images.githubusercontent.com/126198310/224706939-0864616b-b1a8-4d5f-a570-ed3f4832d756.png)
 
 
 
-Beispielprojekt: https://github.com/mboosch/hh-java-23-1-spring
+
 
