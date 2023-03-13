@@ -47,10 +47,18 @@ Ist ein Quelloffenes Framework für die Java Plattform seit 2002. Damit soll die
 Auf der Seite https://start.spring.io können wir neue Projekte aufsetzen. In Intellij wählen wir unter **Generators** dann **Spring Initializr** und wählen dann als Type **Maven** aus:
 ![image](https://user-images.githubusercontent.com/126198310/224701249-4c01aca6-a448-4e76-9029-d5626b8fa17e.png)
 
+Als nächstes setzen wir unter Dependencies -> Web -> Spring Web einen Haken und erstellen das neue Web-Projekt.
 
+<img width="590" alt="NewProjectSpringWeb" src="https://user-images.githubusercontent.com/34012242/224836836-65c2f381-6597-4eec-a506-08f46673c07d.png">
 
+Spring sorgt dafür, dass das Rad nicht jedes Mal neu erfunden werden muss und hilft uns dabei das Leben zu erleichtern. Zu sehen ist, dass eine ausführbare Web-Applikation mit der Klasse DemoApplication erstellt wurde. **Annotationen** haben wir bereits bei JUnit Tests kennengelernt. Durch die Markierung **@** wie bspw. @SpringBootApplication, @GetMapping oder @PathVariable erkennt das Programm "Anmerkungen" an Klassen, Methoden oder Variablen. Spring macht "magisches" intelligenten Verhalten mit Annotationen möglich. 
+ 
+<img width="974" alt="NewProjectDemoApplication" src="https://user-images.githubusercontent.com/34012242/224841714-626f713c-8e8b-4b1d-bb34-ef04f58de8f6.png">
 
-Anhand **@RequestMapping**  können wir dann einen Path eingeben. Wir können dann unter **Localhost:8080** unseren Code sehen. Wir müssen hier lediglich die URL ergänzen mit dem Teil, welches wir in **@GetMapping** definiert haben:
+Um den Rahmen dieses Protokolls nicht zu sprengen, wird nicht auf die Begriffe [REST und REST-API](https://www.redhat.com/de/topics/api/what-is-a-rest-api#was-ist-eine-rest-api) eingegangen. 
+
+Wir erstellen eine neue Klasse **TestController** mit den Annotationen **@RestController** sowie **@RequestMapping**. Anhand dieser Klasse können wir REST Endpunkte bereitstellen. Der String ("/test") rechts neben der Annotation @RequestMapping gibt den Pfad an (http://localhost:8080/test).
+Die Annotation @GetMapping stellt Get REST Endpunkte bereit und ruft in der Regel eine Service-Methode auf, wie bspw. die getGreetings()-Methode unten. Auf die Get Anfrage erhalten wir in der Regel ein JSON Objekt zurück. 
 
 ```
 package com.example.demo;
