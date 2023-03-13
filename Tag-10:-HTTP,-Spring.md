@@ -58,7 +58,7 @@ Spring sorgt dafür, dass das Rad nicht jedes Mal neu erfunden werden muss und h
 Um den Rahmen dieses Protokolls nicht zu sprengen, wird nicht auf die Begriffe [REST und REST-API](https://www.redhat.com/de/topics/api/what-is-a-rest-api#was-ist-eine-rest-api) eingegangen. 
 
 Wir erstellen eine neue Klasse **TestController** mit den Annotationen **@RestController** sowie **@RequestMapping**. Anhand dieser Klasse können wir REST Endpunkte bereitstellen. Der String ("/test") rechts neben der Annotation @RequestMapping gibt den Pfad an (http://localhost:8080/test).
-Die Annotation @GetMapping stellt Get REST Endpunkte bereit und ruft in der Regel eine Service-Methode auf, wie bspw. die getGreetings()-Methode unten. Auf die Get Anfrage erhalten wir in der Regel ein JSON Objekt zurück. 
+Die Annotation @GetMapping stellt Get REST Endpunkte bereit und ruft eine Service-Methode auf, wie bspw. die getGreetings()-Methode unten. Auf die Get Anfrage erhalten wir in der Regel ein JSON Objekt zurück. 
 
 ```
 package com.example.demo;
@@ -108,3 +108,4 @@ Schicken wir diese Get-Request ** http://localhost:8080/api/products/3 ** erhalt
 
 <img width="995" alt="Bildschirmfoto 2023-03-14 um 00 13 24" src="https://user-images.githubusercontent.com/34012242/224852678-459018d3-916e-4dee-99fd-be0e62525367.png">
 
+** Request Param ** Comming soon...
