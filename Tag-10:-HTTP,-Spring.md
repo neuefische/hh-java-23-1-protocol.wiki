@@ -94,6 +94,7 @@ Wenn wir einen Schritt weitergehen und die Aufgabe Ordersystem zu einer Web-Appl
 <img width="1002" alt="ShopController" src="https://user-images.githubusercontent.com/34012242/224849740-61cf2a24-d65d-4ad0-af37-cd07c1d30632.png">
 
 Schicken wir ein Get-Request bei **Postman** mit folgender URL **http://localhost:8080/api/products** erhalten solch eine Antwort in JSON-Format.
+<img width="1362" alt="Bildschirmfoto 2023-03-14 um 00 00 58" src="https://user-images.githubusercontent.com/34012242/224851935-faf0f866-d448-41b8-9a5d-8f5f27e08e4b.png">
 
  
 
