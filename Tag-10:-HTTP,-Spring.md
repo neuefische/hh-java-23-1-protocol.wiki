@@ -106,4 +106,5 @@ Mit der Annotation @PathVariable können spezifische Get-Anfragen gestellt werde
 ```
 Schicken wir diese Get-Request ** http://localhost:8080/api/products/3 ** erhalten wir folgendes JSON Objekt zurück 
 
+<img width="995" alt="Bildschirmfoto 2023-03-14 um 00 13 24" src="https://user-images.githubusercontent.com/34012242/224852678-459018d3-916e-4dee-99fd-be0e62525367.png">
 
