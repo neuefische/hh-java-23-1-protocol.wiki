@@ -80,7 +80,7 @@ public class TestController {
 
 Wir können dann über den Localhost:8080 und dem entsprechenden Mapping das Programm sehen:
 
-![image](https://user-images.githubusercontent.com/126198310/224706939-0864616b-b1a8-4d5f-a570-ed3f4832d756.png)
+![image](https://user-images.githubusercontent.com/126198310/224707221-15d5fd85-8466-4131-92ed-392a50a06a8c.png)
 
 
 
