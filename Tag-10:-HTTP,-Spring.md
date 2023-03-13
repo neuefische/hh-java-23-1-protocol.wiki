@@ -96,16 +96,14 @@ Wenn wir einen Schritt weitergehen und die Aufgabe Ordersystem zu einer Web-Appl
 Schicken wir ein Get-Request bei **Postman** mit folgender URL **http://localhost:8080/api/products** erhalten solch eine Antwort in JSON-Format.
 <img width="1362" alt="Bildschirmfoto 2023-03-14 um 00 00 58" src="https://user-images.githubusercontent.com/34012242/224851935-faf0f866-d448-41b8-9a5d-8f5f27e08e4b.png">
 
- 
+Mit der Annotation @PathVariable können spezifische Get-Anfragen gestellt werden. Die Annotation wird vor einem Parameter eingesetzt.
 
-
-Mit der Annotation @PathVariable können spezifische Get Anfragen gestellt werden. Die Annotation wird vor einem Parameter eingesetzt.
 ```
 @GetMapping("/products/{id}")           
     public Product getProducts(@PathVariable String id) {
         return shopService.getProduct(id);
     }
 ```
-
+Schicken wir diese Get-Request ** http://localhost:8080/api/products/3 ** erhalten wir folgendes JSON Objekt zurück 
 
 
