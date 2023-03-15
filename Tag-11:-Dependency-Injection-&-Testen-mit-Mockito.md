@@ -66,19 +66,35 @@ in the constructor is thrown in, setter, seculator
 we want to create
 
 # Testen mit Mockito mock()
-Zum Testen wollen wir keine neuen Repositories, denn diese könnten Fehler enthalten. Daher erstellen wir einen Dummy mit mock(), dem wir ein Verhalten beibringen und kontrolliert mit JUnit testen.
+Zum Testen wollen wir keine neuen Repositories, denn diese könnten Fehler enthalten. Statt "new" (z. B. "new ProductRepository" erstellen wir einen Dummy mit mock() (z. B. mock(ProductRepository.class)), dem wir ein Verhalten beibringen und kontrolliert mit JUnit testen können.
+
+(Beispiel aus dem RealLife: Wir bauen kein Flugzeug, sondern ein Papierflugzeug und lassen diesen fliegen.)
 
 1. Wir erzeugen ein **mock()**, indem wir die Methoden testen. zB in unserem Beispiel 
 ```
-`OrderRepository orderRepository = mock(OrderRepository.class);`
-`ProductRepository productRepository = mock(ProductRepository.class);`
-`IdService idService = mock(IdService.class);`
-`ShopService shopService = new ShopService(productRepository, orderRepository, idService);`
+OrderRepository orderRepository = mock(OrderRepository.class);
+ProductRepository productRepository = mock(ProductRepository.class);
+IdService idService = mock(IdService.class);
+ShopService shopService = new ShopService(productRepository, orderRepository, idService);
 ```
 2. wir bringen ihm ein Verhalten bei. 
-```
-`@Test`
-`void getProduct(){ ... }`
-```
 3. wir überprüfen mit when() und verify, ob das vorgesehene Verhalten tatsächlich eintritt. Verify ist dabei eine Extra-Überprüfung als Zwischenschritt wie assert.
 (für jedes when() muss es ein verify geben.)
+```
+@Test
+    void listProducts(){
+        //GIVEN
+        when(productRepository.list())
+                .thenReturn(List.of(new Product("1", "Apple")));
+
+        //WHEN
+        List<Product> actual = shopService.listProducts();
+
+        //THEN
+        List<Product> expected = List.of(new Product("1", "Apple"));
+
+
+        verify(productRepository).list();
+        assertEquals(expected, actual);
+    }
+```
