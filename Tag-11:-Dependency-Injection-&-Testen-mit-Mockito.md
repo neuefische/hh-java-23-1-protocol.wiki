@@ -70,7 +70,7 @@ Zum Testen wollen wir keine neuen Repositories, denn diese könnten Fehler entha
 
 (Beispiel aus dem RealLife: Wir bauen kein Flugzeug, sondern ein Papierflugzeug und lassen diesen fliegen.)
 
-1. Wir erzeugen ein **mock()**, indem wir die Methoden testen. zB in unserem Beispiel 
+1. Wir erzeugen ein **mock()**.
 ```
 OrderRepository orderRepository = mock(OrderRepository.class);
 ProductRepository productRepository = mock(ProductRepository.class);
