@@ -2,8 +2,20 @@
 
 
 #  Integrationtest
+Integrationstest testet, ob im Projekt alle Abhängigkeiten zusammen als Ganzes funktionieren (Test, der alle drei Schichten - s.u. - durchläuft). Getestet wird im Dreischichtenmodell von oben nach unten: 
 
-// Wir schreiben einen Integrationstest und stellen sicher dass
+<img width="451" alt="Screenshot 2023-03-15 at 14 22 32" src="https://user-images.githubusercontent.com/126061860/225372441-22fcc8d8-4607-48d1-9672-423074d1aabf.png">
+
+## Test mit allen zugehörigen Detailkommentaren
+**mockMvC:** Objekt, über welches Anfragen an Server versendet werden können (wird neu erstellt via @Autowired)
+
+**@DirtiesContext:** entweder über die Klasse schreiben, um nach jedem Test neutralen zustand herzustellen, oder: über alle Tests schreiben, welche neutralen Zustand benötigen
+
+
+
+``` 
+
+// Wir schreiben einen Integrationstest und stellen sicher dass:
 // - die HTTP Methoden ausgeführt werden
 // - der Service läuft
 // - das Repo die Daten hergibt
@@ -14,10 +26,9 @@
 @AutoConfigureMockMvc
 class ShopIntegrationTest {
 
-``` 
-    // Mock = So was wie Nachmachen
-    // MockMvc ermöglicht uns Anfragen nachzumachen
-    // Damit mockMvc NICHT null ist, müssen wir die Abhängigkeit, d.h. die DEPENDENCY bereitstellen...
+     // Mock = So was wie Nachmachen 
+     // MockMvc ermöglicht uns Anfragen nachzumachen 
+     // Damit mockMvc NICHT null ist, müssen wir die Abhängigkeit, d.h. die DEPENDENCY bereitstellen... 
     @Autowired
     MockMvc mockMvc;
 
@@ -108,3 +119,22 @@ class ShopIntegrationTest {
     }
 }
 ``` 
+
+## Imports
+
+Beim Coach gab es Importprobleme, einen Import hatte er manuell hinzugefügt (ich meine es war: MockMvcRequestBuilders.get), hierfür nochmal alle Imports untenstehend falls das hier auch bei jemandem vorkommt: 
+
+import org.junit.jupiter.api.Test;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
+import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.http.MediaType;
+import org.springframework.test.annotation.DirtiesContext;
+import org.springframework.test.web.servlet.MockMvc;
+import org.springframework.test.web.servlet.request.MockMvcRequestBuilders;
+
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
+import static org.junit.jupiter.api.Assertions.*;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.content;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;)
