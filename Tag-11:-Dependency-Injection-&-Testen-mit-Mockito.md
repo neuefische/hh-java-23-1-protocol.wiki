@@ -64,3 +64,17 @@ DI means: Throw in a dependency , via the setter, via the constructor.
 create object, we take the objects, they are automatically created in our constructor with private final 
 in the constructor is thrown in, setter, seculator
 we want to create
+
+# Testen mit Mockito mock()
+Zum Testen wollen wir keine neuen Repositories, denn diese könnten Fehler enthalten. Daher erstellen wir einen Dummy mit mock(), dem wir ein Verhalten beibringen und kontrolliert mit JUnit testen.
+
+1. Wir erzeugen ein **mock()**, indem wir die Methoden testen. zB in unserem Beispiel 
+`OrderRepository orderRepository = mock(OrderRepository.class);`
+`ProductRepository productRepository = mock(ProductRepository.class);`
+`IdService idService = mock(IdService.class);`
+`ShopService shopService = new ShopService(productRepository, orderRepository, idService);`
+2. wir bringen ihm ein Verhalten bei. 
+`@Test`
+`void getProduct(){ ... }`
+3. wir überprüfen mit when() und verify, ob das vorgesehene Verhalten tatsächlich eintritt. Verify ist dabei eine Extra-Überprüfung als Zwischenschritt wie assert.
+(für jedes when() muss es ein verify geben.)
