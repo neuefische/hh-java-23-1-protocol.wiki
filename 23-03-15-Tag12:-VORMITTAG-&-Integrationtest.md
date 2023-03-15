@@ -14,6 +14,7 @@
 @AutoConfigureMockMvc
 class ShopIntegrationTest {
 
+``` 
     // Mock = So was wie Nachmachen
     // MockMvc ermöglicht uns Anfragen nachzumachen
     // Damit mockMvc NICHT null ist, müssen wir die Abhängigkeit, d.h. die DEPENDENCY bereitstellen...
@@ -106,3 +107,4 @@ class ShopIntegrationTest {
                         ));
     }
 }
+``` 
