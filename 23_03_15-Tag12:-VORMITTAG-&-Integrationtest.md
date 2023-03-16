@@ -97,7 +97,7 @@ public class Product {
 ---
 
 # Records
-Ein Record ist eine spezielle Klasse, die als "schlanke read-only Datenstruktur" verwendet wird. Auch so kann wieder Code gespart werden. Wird eigentlich nur auf Model- (=Daten-) Klassen angewendet.
+Ein Record ist eine spezielle Klasse, die als "schlanke read-only Datenstruktur" verwendet wird. Auch so kann wieder Code gespart werden. Wird eigentlich nur auf Model- (=Daten-) Klassen angewendet. **Attribute sind immer private und final.**
 
 Im Record werden automatisch generiert:
 * `Getter` (es gibt keinen Setter, da immutable!)
