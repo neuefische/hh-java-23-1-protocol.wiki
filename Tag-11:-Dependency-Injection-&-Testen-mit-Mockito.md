@@ -65,7 +65,7 @@ Mechanism where dependencies are automatically injected into a constructor or me
 DI is a mechanism used in the context of Inversion of Control.
 DI means: Throw in a dependency , via the setter, via the constructor, create object,
 we take the objects, they are automatically created in our constructor with private final in the constructor is thrown in,
-setter, seculator (what we want to create)
+setter, Ceculator (what we want to create)
 
 
 # Testen mit Mockito mock()
