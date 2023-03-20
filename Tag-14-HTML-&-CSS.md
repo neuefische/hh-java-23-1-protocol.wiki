@@ -1,5 +1,6 @@
 #  CSS (Cascading Style Sheets)
 ## CSS Basics
+<a href="https://css-tricks.com">CSS Guide</a>
 * CSS erlaubt HTML zu designen und zu verändern
 * CSS beschreibt das Design
 * Auch CSS ist keine Programmiersprache
