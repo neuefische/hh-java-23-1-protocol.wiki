@@ -71,7 +71,7 @@ Jeder CSS-Selektor hat seinen Platz in der Spezifitätshierarchie.
 2. IDs - Example: #navbar
 3. Classes, pseudo-classes, attribute selectors - Example: .test, :hover, [href]
 4. Elements and pseudo-elements - Example: h1, ::before
-### The table below shows some examples on how to calculate specificity values:
+### Die folgende Tabelle zeigt einige Beispiele zur Berechnung von Spezifitätswerten:
 <table class="ws-table-all notranslate">
   <tbody><tr>
     <th>Selector</th>
