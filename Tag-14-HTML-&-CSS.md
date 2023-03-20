@@ -65,7 +65,7 @@
 </div>
 
 ### Specificity Hierarchy
-Every CSS selector has its place in the specificity hierarchy.
+Jeder CSS-Selektor hat seinen Platz in der Spezifitätshierarchie.
 
 1. Inline styles - Example: `<h1 style="color: pink;">`
 2. IDs - Example: #navbar
