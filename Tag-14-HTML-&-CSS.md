@@ -1,6 +1,6 @@
 #  CSS (Cascading Style Sheets)
 ## CSS Basics
-<a href="https://developer.mozilla.org/">CSS Documentation</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS">CSS Documentation</a>
 * CSS erlaubt HTML zu designen und zu verändern
 * CSS beschreibt das Design
 * Auch CSS ist keine Programmiersprache
