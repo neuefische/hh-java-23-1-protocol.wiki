@@ -1,0 +1,148 @@
+#  CSS (Cascading Style Sheets)
+## CSS Basics
+* CSS erlaubt HTML zu designen und zu verändern
+* CSS beschreibt das Design
+* Auch CSS ist keine Programmiersprache
+* Elemente können z.B. durch ihren Typ, Klassennamen, oder durch eine ID refrenziert werden.
+* lemente können durch CSS beliebig verändert werden
+### Einbinden über link Tag im head des html Dokuments.
+`<link rel="stylesheet" href="css/style.css" />`
+## Rulesets
+* wählen 1 oder mehrere Elemente aus und wenden darauf verschiedene Rules an.
+* Selektoren können verknüpft werden um präzise Auswahl zu treffen.
+<pre><code class="language-css"><span class="hljs-selector-tag">p</span>, <span class="hljs-selector-tag">div</span> { <span class="hljs-comment">/* Alle p und alle div Elemente */</span>
+  <span class="hljs-attribute">border</span>: <span class="hljs-number">1px</span> solid red;
+}
+
+<span class="hljs-selector-tag">div</span> <span class="hljs-selector-class">.box</span> { <span class="hljs-comment">/* Klasse box innerhalb eines divs */</span>
+  <span class="hljs-attribute">width</span>: <span class="hljs-number">100px</span>;
+  <span class="hljs-attribute">height</span>: <span class="hljs-number">100px</span>;
+}
+
+<span class="hljs-selector-tag">p</span><span class="hljs-selector-pseudo">:nth-child</span>(<span class="hljs-number">2</span>) { <span class="hljs-comment">/* Jedes 2. p Element */</span>
+  <span class="hljs-attribute">background-color</span>: <span class="hljs-number">#a0a0a0</span>;
+}
+</code></pre>
+## All CSS Simple Selectors
+<div class="w3-responsive">
+<table class="ws-table-all notranslate">
+  <tbody><tr>
+    <th style="width:20%">Selector</th>
+    <th style="width:20%">Example</th>
+    <th>Example description</th>
+  </tr>
+  <tr>
+    <td><a href="/cssref/sel_id.asp">#<i>id</i></a></td>
+    <td class="notranslate">#firstname</td>
+    <td>Selects the element with id="firstname"</td>
+  </tr>
+  <tr>
+    <td><a href="/cssref/sel_class.asp">.<i>class</i></a></td>
+    <td class="notranslate">.intro</td>
+    <td>Selects all elements with class="intro"</td>
+  </tr>
+  <tr>
+    <td><em><a href="../cssref/sel_element_class.asp">element.class</a></em></td>
+    <td class="notranslate">p.intro</td>
+    <td>Selects only &lt;p&gt; elements with class="intro"</td>
+  </tr>
+  <tr>
+    <td><a href="/cssref/sel_all.asp">*</a></td>
+    <td class="notranslate">*</td>
+    <td>Selects all elements</td>
+  </tr>
+  <tr>
+    <td><i><a href="/cssref/sel_element.asp">element</a></i></td>
+    <td class="notranslate">p</td>
+    <td>Selects all &lt;p&gt; elements</td>
+  </tr>
+  <tr>
+    <td><i><a href="/cssref/sel_element_comma.asp">element,element,..</a></i></td>
+    <td class="notranslate">div, p</td>
+    <td>Selects all &lt;div&gt; elements and all &lt;p&gt; elements</td>
+  </tr>
+</tbody></table>
+</div>
+
+### Specificity Hierarchy
+Every CSS selector has its place in the specificity hierarchy.
+
+There are four categories which define the specificity level of a selector:
+1. Inline styles - Example: `<h1 style="color: pink;">`
+2. IDs - Example: #navbar
+3. Classes, pseudo-classes, attribute selectors - Example: .test, :hover, [href]
+4. Elements and pseudo-elements - Example: h1, ::before
+### The table below shows some examples on how to calculate specificity values:
+<table class="ws-table-all notranslate">
+  <tbody><tr>
+    <th>Selector</th>
+    <th>Specificity Value</th>
+    <th>Calculation</th>
+  </tr>
+  <tr>
+    <td>p</td>
+    <td>1</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>p.test</td>
+    <td>11</td>
+    <td>1 + 10</td>
+  </tr>
+  <tr>
+    <td>p#demo</td>
+    <td>101</td>
+    <td>1 + 100</td>
+  </tr>
+  <tr>
+    <td>&lt;p style="color: pink;"&gt;</td>
+    <td>1000</td>
+    <td>1000</td>
+  </tr>
+  <tr>
+    <td>#demo</td>
+    <td>100</td>
+    <td>100</td>
+  </tr>
+  <tr>
+    <td>.test</td>
+    <td>10</td>
+    <td>10</td>
+  </tr>
+  <tr>
+    <td>p.test1.test2</td>
+    <td>21</td>
+    <td>1 + 10 + 10</td>
+  </tr>
+  <tr>
+    <td>#navbar p#demo</td>
+    <td>201</td>
+    <td>100 + 1 + 100</td>
+  </tr>
+  <tr>
+    <td>*</td>
+    <td>0</td>
+    <td>0 (the universal selector is ignored)</td>
+  </tr>
+  </tbody></table>
+
+## Flexbox
+* Standardisiertes Layout das alle Browser unterstützen.
+* Simple Regeln um Boxen zu positionieren, unabhängig von Bildschirmgröße.
+* Flexboxen sind inkompatibel zu anderen Positionierungsangaben.
+* Passt sich dynamisch an Bildschirmgrößen an.
+<h4>justify-content</h4>
+<figure class="wp-block-image is-resized"><img decoding="async" src="https://css-tricks.com/wp-content/uploads/2018/10/justify-content.svg" alt="flex items within a flex container demonstrating the different spacing options" width="350"></figure>
+<h4>align-items</h4>
+<figure class="wp-block-image is-resized"><img decoding="async" src="https://css-tricks.com/wp-content/uploads/2018/10/align-items.svg" alt="demonstration of differnet alignment options, like all boxes stuck to the top of a flex parent, the bottom, stretched out, or along a baseline" width="350"></figure>
+
+<a href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/">Flexbox Guide</a>
+
+## Grid
+* Layout anhand eines fixen Gitternetzes
+* Passt sich nur bedingt an die Bildschirmgröße an
+* Gut für App-Layouts
+<img decoding="async" loading="lazy" src="https://css-tricks.com/wp-content/uploads/2018/11/dddgrid-template-areas.svg" alt="Example of grid-template-areas" width="347" height="268">
+
+<a href="https://css-tricks.com/snippets/css/complete-guide-grid/">Grid Guide</a>
+
