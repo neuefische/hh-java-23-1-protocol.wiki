@@ -68,36 +68,27 @@ we take the objects, they are automatically created in our constructor with priv
 setter, Ceculator (what we want to create)
 
 
-# Testen mit Mockito mock()
-Zum Testen wollen wir keine neuen Repositories, denn diese könnten Fehler enthalten. Statt "new" (z. B. "new ProductRepository" erstellen wir einen Dummy mit mock() (z. B. mock(ProductRepository.class)), dem wir ein Verhalten beibringen und kontrolliert mit JUnit testen können.
+# Mocken mit mock()
+Wenn im 3-Schichten Modell (Controller, Service, Repository) Abhängigkeiten bestehen und wir eine Methode testen wollen, erstellen wir ein Mock. Ein Mock ist eine Fake-Klasse/gefaketes Objekt, zum Beispiel
+`mock(Repository.class)` 
+(würden wir ein new erstellen, würden wir Fehler riskieren. Mit dem Mocken umgehen wir sie.)
 
-(Beispiel aus dem RealLife: Wir bauen kein Flugzeug, sondern ein Papierflugzeug und lassen diesen fliegen.)
-
-1. Wir erzeugen ein **mock()**.
-```
-OrderRepository orderRepository = mock(OrderRepository.class);
-ProductRepository productRepository = mock(ProductRepository.class);
-IdService idService = mock(IdService.class);
-ShopService shopService = new ShopService(productRepository, orderRepository, idService);
-```
-2. wir bringen ihm ein Verhalten bei. 
-3. wir überprüfen mit when() und verify, ob das vorgesehene Verhalten tatsächlich eintritt. Verify ist dabei eine Extra-Überprüfung als Zwischenschritt wie assert.
-(für jedes when() muss es ein verify geben.)
-```
-@Test
-    void listProducts(){
-        //GIVEN
-        when(productRepository.list())
-                .thenReturn(List.of(new Product("1", "Apple")));
-
-        //WHEN
-        List<Product> actual = shopService.listProducts();
-
-        //THEN
-        List<Product> expected = List.of(new Product("1", "Apple"));
+<img width="869" alt="Bildschirm­foto 2023-03-20 um 09 38 07" src="https://user-images.githubusercontent.com/43986420/226287966-87eb52c0-3e06-4676-acac-1eace1e23519.png">
 
 
-        verify(productRepository).list();
-        assertEquals(expected, actual);
-    }
-```
+Dieses Mock gibt es nur für 1 Testfall. Dabei nutzen wir Moskito als Library. 
+Im Mock muss danach immer ein when, then und verify geben.
+` when (repository.get()). then return (new product())`
+Wenn der Mock fehl schlägt, wissen wir, dass es an get lag. 
+
+Zum Testen wollen wir keine neuen Repositories, denn diese könnten Fehler enthalten. 
+
+Verify ist dabei eine Extra-Überprüfung als Zwischenschritt wie assert.
+
+![Bildschirm­foto 2023-03-20 um 09 39 41](https://user-images.githubusercontent.com/43986420/226287998-96a64bc6-d8dd-4be2-bb99-d11308015737.png)
+
+
+Beispiel aus dem RealLife: Wir wollen die Flugbahn testen und bauen kein neues Flugzeug, sondern ein Papierflugzeug.
+
+
+
