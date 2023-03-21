@@ -1,8 +1,8 @@
 #HTML (HyperText Markup Language)
 HTML ist eine Auszeichnungssprache (keine Programmiersprache)
-* Alle HTML-Dokumente müssen mit einer Dokumenttyp-Deklaration beginnen: <!DOCTYPE html>
-* Das HTML-Dokument selbst beginnt mit <html> und endet mit </html>
-* Der sichtbare Teil des HTML-Dokuments liegt zwischen <body> und </body>
+* Alle HTML-Dokumente müssen mit einer Dokumenttyp-Deklaration beginnen: "<!DOCTYPE html>"
+* Das HTML-Dokument selbst beginnt mit "<html>" und endet mit "</html>"
+* Der sichtbare Teil des HTML-Dokuments liegt zwischen "<body>" und "</body>"
 
 `<!DOCTYPE html>`
 `<html>`
