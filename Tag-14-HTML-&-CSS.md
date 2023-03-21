@@ -3,6 +3,7 @@ HTML ist eine Auszeichnungssprache (keine Programmiersprache)
 * Alle HTML-Dokumente müssen mit einer Dokumenttyp-Deklaration beginnen: `<!DOCTYPE html>`
 * Das HTML-Dokument selbst beginnt mit `<html>` und endet mit `</html>`
 * Der sichtbare Teil des HTML-Dokuments liegt zwischen `<body>` und `</body>`
+* Mit dem Title definieren wir den den Namen unserer Website `<Title>`Website`</Title>` (dieser wird im Reiter des Tabs angezeigt)
 
 Aufbau <br>
 `!DOCTYPE html>`<br>
