@@ -6,7 +6,7 @@ HTML ist eine Auszeichnungssprache (keine Programmiersprache)
 * Mit dem Titel definieren wir den Namen unserer Website: `<Title>`Website`</Title>` <br>
 (dieser wird im Reiter des Tabs angezeigt)
 * Der Title wird im Head und über den Body geschrieben<br>
-* Die Headings werden in den Body geschrieben und können mit `<h1>Überschrift 1</h1>` bis`<h6>Überschrift 6</h6>` definiert werden<br>
+* Die Headings werden in den Body geschrieben und können mit `<h1>Überschrift 1</h1>` bis`<h6>Überschrift 6</h6>` unterteilt werden<br>
 * Die Headings dienen nicht nur als Überschriften, sondern sind auch für den Googlebot relevant, der die Website in den Google-Suchergebnissen anzeigt.<br>
   
 Aufbau <br>
