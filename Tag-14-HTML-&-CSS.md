@@ -3,16 +3,35 @@ HTML ist eine Auszeichnungssprache (keine Programmiersprache)
 * Alle HTML-Dokumente müssen mit einer Dokumenttyp-Deklaration beginnen: `<!DOCTYPE html>`
 * Das HTML-Dokument selbst beginnt mit `<html>` und endet mit `</html>`
 * Der sichtbare Teil des HTML-Dokuments liegt zwischen `<body>` und `</body>`
-* Mit dem Title definieren wir den den Namen unserer Website `<Title>`Website`</Title>` (dieser wird im Reiter des Tabs angezeigt)
-
+* Mit dem Titel definieren wir den Namen unserer Website: `<Title>`Website`</Title>` <br>
+(dieser wird im Reiter des Tabs angezeigt)
+* Der Title wird im Head und über den Body geschrieben<br>
+* Die Headings werden in den Body geschrieben und können mit `<h1>Überschrift 1</h1>` bis`<h6>Überschrift 6</h6>` definiert werden<br>
+* Die Headings dienen nicht nur als Überschriften, sondern sind auch für den Googlebot relevant, der die Website in den Google-Suchergebnissen anzeigt.<br>
+  
 Aufbau <br>
 `!DOCTYPE html>`<br>
 `<html>`<br>
+`<head>`<br>
+`<Title>Website</Title>`<br>
+`</head>`<br>
 `<body>`<br>
 `<h1>My First Heading</h1>`<br>
 `<p>My first paragraph.</p>`<br>
+`<h2>My second Heading</h2>`<br>
+`<p>My second paragraph </p>`<br>
 `</body>`<br>
 `</html>`<br>
+
+*Alle Tags findet ihr unter [AllTheTags](https://allthetags.com/)<br>
+*(mit `<a href="https://allthetags.com">AllTheTags</a>` könnt ihr Hyperlinks einfügen)<br>
+## So erstellen wir uns Projekt bei IntelliJ
+* Wir gehen auf File -> new Project, und wählen dort ein "empty Project" <br>
+![Bildschirm­foto 2023-03-21 um 08 26 11](https://user-images.githubusercontent.com/126148715/226541742-dcd51465-1c76-42aa-9068-f20ebe954fe4.png)
+* danach erstellen wir uns eine index.html-file <br>
+![Bildschirm­foto 2023-03-21 um 08 29 55](https://user-images.githubusercontent.com/126148715/226542248-9db18d73-fd4f-417c-83f6-0d085639688d.png)<br>
+
+## 
 
 
 
