@@ -1,3 +1,20 @@
+#HTML (HyperText Markup Language)
+*HTML ist eine Auszeichnungssprache (keine Programmiersprache)
+*Alle HTML-Dokumente müssen mit einer Dokumenttyp-Deklaration beginnen: <!DOCTYPE html>.
+*Das HTML-Dokument selbst beginnt mit <html> und endet mit </html>.
+*Der sichtbare Teil des HTML-Dokuments liegt zwischen <body> und </body>.
+
+`<!DOCTYPE html>`
+`<html>`
+`<body>`
+
+`<h1>My First Heading</h1>`
+`<p>My first paragraph.</p>`
+
+`</body>`
+`</html>`
+
+
 #  CSS (Cascading Style Sheets)
 ## CSS Basics
 <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">CSS Documentation</a>
