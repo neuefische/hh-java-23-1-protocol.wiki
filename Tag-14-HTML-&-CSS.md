@@ -195,3 +195,4 @@ Jeder CSS-Selektor hat seinen Platz in der Spezifitätshierarchie.
 
 <a href="https://css-tricks.com/snippets/css/complete-guide-grid/">Grid Guide</a>
 
+<a href="https://css-tricks.com/wp-content/uploads/2022/02/css-grid-poster.png">Poster</a>
