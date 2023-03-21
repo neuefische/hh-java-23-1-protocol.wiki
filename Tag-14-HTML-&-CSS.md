@@ -31,7 +31,11 @@ Aufbau <br>
 * danach erstellen wir uns eine index.html-file <br>
 ![Bildschirm­foto 2023-03-21 um 08 29 55](https://user-images.githubusercontent.com/126148715/226542248-9db18d73-fd4f-417c-83f6-0d085639688d.png)<br>
 
-## 
+## Im Browser anzeigen <br>
+* über die Icons können wir in IntelliJ direkt unsere Seite aufrufen <br>
+![Bildschirm­foto 2023-03-21 um 08 44 07](https://user-images.githubusercontent.com/126148715/226544827-e4dff383-14b7-4f1f-9fca-72d4bcd17d0f.png)<br>
+* mit einem Rechtsklick und untersuchen rufen wir den Quellcode der Website auf <br>
+* 
 
 
 
