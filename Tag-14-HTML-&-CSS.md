@@ -37,11 +37,13 @@ Aufbau <br>
 * mit einem Rechtsklick untersuchen und rufen wir den Quellcode der Website auf <br>
 * Im Code oben links finden wir das Dev-Tool für die Endnutzergeräte <br>
 ![Bildschirm­foto 2023-03-21 um 08 51 41](https://user-images.githubusercontent.com/126148715/226545774-ef0b6014-7cfd-4502-a466-61fd6f4a9ed3.png)
-* hier können wir die Geräten auswählen und das Seitenverhältnis per Mausklick anpassen<br>
+* hier können wir die Geräte auswählen und das Seitenverhältnis per Mausklick anpassen<br>
 ![Bildschirm­foto 2023-03-21 um 08 53 54](https://user-images.githubusercontent.com/126148715/226546269-4c633db3-4467-4191-b71b-9960cdeb5670.png)
 
 
-
+### mit HTML sollten wir nur die Information mitgeben die die Seite enthalten soll!<br>
+* am besten keine align =center/rights/left dazuschreiben oder Farben auswählen
+* all das machen wir mir CSS
 
 
 
