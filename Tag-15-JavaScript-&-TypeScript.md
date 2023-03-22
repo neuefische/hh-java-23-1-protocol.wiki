@@ -5,9 +5,18 @@ JavaScript ist eine Skriptsprache. <br> JavaScript hat nichts mit Java zu tun Ja
 Java: Klassen, Methoden; JS: Werte (u.a. Funktionen)<br>
 Java: Compiler (und Typsicherheit); JS: dynamisch<br>
 <br>
+Was mit JS im Vergleich zu HTML und CSS möglich ist, sieht man hier.<br>
+ [HTML vs CSS vs JS](https://html-css-js.com/).  Etwas nach unten scrollen, bis folgendes angezeigt wird:<br>
+![Bildschirm­foto 2023-03-22 um 08 12 15](https://user-images.githubusercontent.com/126405148/226828137-b51d4375-7291-4796-8f3d-34f6d66ede68.png)
+
+<br>
 <br>
 JavaScript ermöglicht es Entwicklern, dynamische und interaktive Webinhalte zu erstellen, indem es auf die Inhalte der Webseite zugreift<br> und diese verändert, ohne dass die Seite neu geladen werden muss.<br>
 Es wird hauptsächlich in der Front-End-Entwicklung verwendet, um HTML- und CSS-Elemente zu verändern.<br>
+
+
+***
+
 
 JavaScript ist schwach typisiert, da es z. B. keine Typangaben in Variablen benötigt.<br>
 Hier ein Code-Beispiel.<br>
