@@ -6,7 +6,7 @@
 Das "click" ist sichtbar im Browser, "Untersuchen"-Ansicht
 
 
-* `function onButtonClick(){console.log("Click")}
+`function onButtonClick(){console.log("Click")}
 return (
 <button onClick={onButtonClick}>Knopf<button/>
 )
@@ -24,7 +24,6 @@ Man braucht die `useState()` Funktion. Dieser muss ein Initialwert mitgegeben we
     function onButtonClickIncrease() {
         setTimes(times+1)
         console.log("Click", times)
-
     }
 `
 
