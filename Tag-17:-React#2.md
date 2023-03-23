@@ -43,13 +43,11 @@ Aufruf von Header und Gallery
 --> Das "click" ist sichtbar im Browser, Entwickleransicht
 
 
-`````function onButtonClick(){
-console.log("Click")
-}
+`function onButtonClick(){console.log("Click")}
 return (
 <button onClick={onButtonClick}>Knopf<button/>
 )
-`````
+`
 
 
 2. Timer mit einbauen
