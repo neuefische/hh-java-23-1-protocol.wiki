@@ -1,9 +1,9 @@
 # Wiederholung
 ## React Projekt richtig klonen
 
-gehighlightete Versionen in package.json bedeutet: noch nicht installiert
+Gelb gehighlightete Versionen in package.json bedeutet: noch nicht installiert
 Entweder über Konsole:
-npm install
+`npm install`
 
 Oder per Rechtsklick auf die Version.
 
@@ -35,12 +35,13 @@ Aufruf von Header und Gallery
 ### Import und Export nicht vergessen!
 
 
+
 # React Buttons
 1. Button definieren
 
 `<button onClick={() => {console.log.("click")}}>Knopf<button/>`
 
---> Das "click" ist sichtbar im Browser, Entwickleransicht
+> --> Das "click" ist sichtbar im Browser, Entwickleransicht
 
 
 `function onButtonClick(){console.log("Click")}
