@@ -1,5 +1,10 @@
 # React Buttons mit useState()
 
+Alles, was im Frontend dynamisch sein soll, muss mit einem `useState()` programmiert werden. Dabei werden IMMER eine Variabel und ein Setter in eckigen Klammern mit angegeben!
+
+> const [Variabel, Setter] = useState(Initialwert)
+
+
 ## Button definieren
 
 `<button onClick={() => {console.log.("click")}}>Knopf<button/>`
@@ -33,7 +38,6 @@ Man braucht die `useState()` Funktion. Dieser muss ein Initialwert mitgegeben we
         <div className="App">
             <p>Hallo</p> // Begrüßung wird angezeigt
             <p>{times}</p> // Count wird angezeigt
-            <ActionBar text={text} onTextChange={onTextChange}/>
             <button onClick={onButtonClickIncrease}>Increase</button>
             <button onClick={onButtonClickDecrease}>Decrease</button>
         </div>
@@ -43,17 +47,6 @@ React versucht immer nur die Komponente, die sich verändert hat bzw. neu erzeug
 
 
 
-`return (`
-> `<div>`
-> > `<Hallo/>`
-> > `<p>{times}</p>`
-> > `<button onClick={onButtonClick}>Knopf<button/>`
-> `</div>`
-`)`
-
-Alles was dynamisch sein soll, muss mit einem useState() programmiert werden. Dabei wird IMMER eine Variabel und ein Setter in eckigen Klammern mit angegeben!
-
-> const [Variabel, Setter] = useState(Initialwert)
 
 # React Input mit useState()
 
