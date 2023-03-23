@@ -36,7 +36,7 @@ Aufruf von Header und Gallery
 
 # React Buttons
 
-´´´<button onClick={() => {console.log.("click")}}>Knopf<button/>´´´
+```<button onClick={() => {console.log.("click")}}>Knopf<button/>```
 
 --> sichtbar im Browser, Entwickleransicht
 
