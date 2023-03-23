@@ -35,10 +35,11 @@ Aufruf von Header und Gallery
 
 
 # React Buttons
+1. Button definieren
 
 ```<button onClick={() => {console.log.("click")}}>Knopf<button/>```
 
---> sichtbar im Browser, Entwickleransicht
+--> Das "click" ist sichtbar im Browser, Entwickleransicht
 
 ```
 function onButtonClick(){
@@ -49,20 +50,20 @@ return (
 )
 ```
 
-Timer mit einbauen
+2. Timer mit einbauen
 
-```
-let times = 0
 
-function onButtonClick(){
-times = times +1
-console.log("Click", times)
-}
-return (
-<Hallo/>
-<p>{times}</p>
-<button onClick={onButtonClick}>Knopf<button/>
-)```
+`let times = 0`
+
+`function onButtonClick(){`
+> `times = times +1`
+> `console.log("Click", times)`
+`}`
+`return (`
+> `<Hallo/>`
+> `<p>{times}</p>`
+> `<button onClick={onButtonClick}>Knopf<button/>`
+`)`
 
 ABER: let Variabel funktioniert an dieser Stelle nicht!
 Man braucht ```useState()``` Funktion. Dieser muss ein Initialwert mitgegeben werden, bei uns: 0.
@@ -86,6 +87,6 @@ React versucht nur die Komponente, die sich verändert hat bzw. neu erzeugt wurd
 
 Alles was dynamisch sein soll, muss mit einem useState() programmiert werden. Dabei wird IMMER eine Variabel und ein Setter in eckigen Klammern mit angegeben!
 
-```const [Variabel, Setter] = useState(Initialwert)```
+> const [Variabel, Setter] = useState(Initialwert)
 
 
