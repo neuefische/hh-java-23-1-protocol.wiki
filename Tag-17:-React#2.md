@@ -40,12 +40,14 @@ Aufruf von Header und Gallery
 
 --> sichtbar im Browser, Entwickleransicht
 
-```function onButtonClick(){
+```
+function onButtonClick(){
 console.log("Click")
 }
 return (
 <button onClick={onButtonClick}>Knopf<button/>
-)```
+)
+```
 
 Timer mit einbauen
 
