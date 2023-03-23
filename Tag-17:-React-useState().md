@@ -16,7 +16,7 @@ Man braucht die `useState()` Funktion. Dieser muss ein Initialwert mitgegeben we
 ## Funktionen schreiben, um bei jedem Click hochzuzählen bzw. runterzuzählen
 `
     function onButtonClickIncrease() {
-        setTimes(times+1)
+        setTimes(times +1)
         console.log("Click", times)
     }
 `
@@ -29,15 +29,15 @@ Man braucht die `useState()` Funktion. Dieser muss ein Initialwert mitgegeben we
 
 ## Return Werte
 
-    `return (
+    return (
         <div className="App">
-            <p>Hallo</p>
-            <p>{times}</p>
+            <p>Hallo</p> // Begrüßung wird angezeigt
+            <p>{times}</p> // Count wird angezeigt
             <ActionBar text={text} onTextChange={onTextChange}/>
             <button onClick={onButtonClickIncrease}>Increase</button>
             <button onClick={onButtonClickDecrease}>Decrease</button>
         </div>
-    )`
+    )
 
 React versucht immer nur die Komponente, die sich verändert hat bzw. neu erzeugt wurde zu rendern.
 
