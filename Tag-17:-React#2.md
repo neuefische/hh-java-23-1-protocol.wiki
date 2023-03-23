@@ -15,7 +15,7 @@ Rechts oben erscheint Symbol für (rotes Viereck + start).
 ## Gallery
 mappen + key vergeben für die eineindeutige Zuordnung + Typ für props definieren.
 
-<div><div/> Ein umschließender Container ermöglicht mehrere darin enthaltene Tags. Einzelne tags aneinanderreihen ist innerhab des returns in der export default function Funktion nicht möglich.
+```<div><div/>``` Ein umschließender Container ermöglicht mehrere darin enthaltene Tags. Einzelne tags aneinanderreihen ist innerhab des returns in der export default function Funktion nicht möglich.
 
 Beim Image ein alt vergeben! (falls Bild mal nicht geladen wird, erscheint zumindest der vergebene Text oder z.B. ein anderer String aus dem Array (character.name).
 
@@ -42,28 +42,27 @@ Aufruf von Header und Gallery
 --> Das "click" ist sichtbar im Browser, Entwickleransicht
 
 
-`function onButtonClick(){`
-`console.log("Click")`
-`}`
-`return (`
-`<button onClick={onButtonClick}>Knopf<button/>`
-`)`
+```function onButtonClick(){
+console.log("Click")
+}
+return (
+<button onClick={onButtonClick}>Knopf<button/>
+)
 
 
 2. Timer mit einbauen
 
 
-`let times = 0`
-
-`function onButtonClick(){`
-> `times = times +1`
-> `console.log("Click", times)`
-`}`
-`return (`
-> `<Hallo/>`
-> `<p>{times}</p>`
-> `<button onClick={onButtonClick}>Knopf<button/>`
-`)`
+```let times = 0
+`````````function onButtonClick(){`````````
+````````> `times = times +1`````````
+````````> `console.log("Click", times)`````````
+`````````}`````````
+`````````return (`````````
+````````> `<Hallo/>`````````
+````````> `<p>{times}</p>`````````
+````````> `<button onClick={onButtonClick}>Knopf<button/>`````````
+`````````)`````````
 
 
 ABER: let Variabel funktioniert an dieser Stelle nicht!
