@@ -1,18 +1,19 @@
-**# React Buttons**
-1. **Button definieren**
+# React Buttons mit useState()
 
-> `<button onClick={() => {console.log.("click")}}>Knopf<button/>`
+## Button definieren
+
+`<button onClick={() => {console.log.("click")}}>Knopf<button/>`
 
 Das "click" ist sichtbar im Browser, "Untersuchen"-Ansicht
 
-**2. Timer einbauen mit useState()**
+## Timer einbauen mit useState()
 
 Die let Variabel funktioniert an dieser Stelle nicht!
 Man braucht die `useState()` Funktion. Dieser muss ein Initialwert mitgegeben werden, bei uns: 0.
 
 `const[times, setTimes] = useState(0)`
 
-**3. Funktion bauen, um bei jedem Click hochzuzählen bzw. runterzuzählen**
+## Funktionen schreiben, um bei jedem Click hochzuzählen bzw. runterzuzählen
 `
     function onButtonClickIncrease() {
         setTimes(times+1)
@@ -20,12 +21,23 @@ Man braucht die `useState()` Funktion. Dieser muss ein Initialwert mitgegeben we
     }
 `
 
-function onButtonClickDecrease() {
+`function onButtonClickDecrease() {
         setTimes(times - 1)
         console.log("Unclick", times)
     }
+``
 
-4. 
+## Return Werte
+
+    `return (
+        <div className="App">
+            <p>Hallo</p>
+            <p>{times}</p>
+            <ActionBar text={text} onTextChange={onTextChange}/>
+            <button onClick={onButtonClickIncrease}>Increase</button>
+            <button onClick={onButtonClickDecrease}>Decrease</button>
+        </div>
+    )`
 
 React versucht immer nur die Komponente, die sich verändert hat bzw. neu erzeugt wurde zu rendern.
 
