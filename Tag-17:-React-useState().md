@@ -5,20 +5,20 @@ Alles, was im Frontend dynamisch sein soll, muss mit einem `useState()` programm
 > const [Variabel, Setter] = useState(Initialwert)
 
 
-## Button definieren
+## 1. Button definieren
 
 `<button onClick={() => {console.log.("click")}}>Knopf<button/>`
 
 Das "click" ist sichtbar im Browser, "Untersuchen"-Ansicht
 
-## Timer einbauen mit useState()
+## 2. Timer einbauen mit useState()
 
 Die let Variabel funktioniert an dieser Stelle nicht!
 Man braucht die `useState()` Funktion. Dieser muss ein Initialwert mitgegeben werden, bei uns: 0.
 
 `const[times, setTimes] = useState(0)`
 
-## Funktionen schreiben, um bei jedem Click hochzuzählen bzw. runterzuzählen
+## 3. Funktionen schreiben, um bei jedem Click hochzuzählen bzw. runterzuzählen
 `
     function onButtonClickIncrease() {
         setTimes(times +1)
@@ -32,7 +32,7 @@ Man braucht die `useState()` Funktion. Dieser muss ein Initialwert mitgegeben we
     }
 `
 
-## Return Werte
+## 4. Return Werte
 
     return (
         <div className="App">
@@ -45,7 +45,7 @@ Man braucht die `useState()` Funktion. Dieser muss ein Initialwert mitgegeben we
 
 React versucht immer nur die Komponente, die sich verändert hat bzw. neu erzeugt wurde zu rendern.
 
-## Ansicht im Browser (ohne Styling)
+## 5. Ansicht im Browser (ohne Styling)
 
 ![image](https://user-images.githubusercontent.com/125737210/227303253-47e65f3f-babb-482b-8469-3891753c2711.png)
 
@@ -53,11 +53,14 @@ React versucht immer nur die Komponente, die sich verändert hat bzw. neu erzeug
 
 # React Input mit useState()
 
+`<input/>` erstellt ein Eingabefeld ohne Funktion und ohne Zugriff auf den getippten Inhalt.
 
+`const[text, setText] = useState("")` speichert die getippten Inhalte ab.
 
-```<input/>```
-```const[test, setText] = useState("")```
-```<input value={text}/>```
+`<input value={text}/>` verbindet useState() und das Eingabefeld
+
+`onChange={onTextChange}` ruft bei Eingabe (onChange) die Funktion onTextChange auf
+ 
 
 2. Event einfügen mit einem HTML Input Check
 
