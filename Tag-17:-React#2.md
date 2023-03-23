@@ -53,19 +53,19 @@ return (
 2. Timer mit einbauen
 
 
-```let times = 0```
-```function onButtonClick(){
+`let times = 0`
+`function onButtonClick(){
 times = times +1
 console.log("Click", times)
-}```
-```return (
+}`
+`return (
 <Hallo/>
 <p>{times}</p>
 <button onClick={onButtonClick}>Knopf<button/>
-)```
+)`
 
 ABER: let Variabel funktioniert an dieser Stelle nicht!
-Man braucht ```useState()``` Funktion. Dieser muss ein Initialwert mitgegeben werden, bei uns: 0.
+Man braucht `useState()` Funktion. Dieser muss ein Initialwert mitgegeben werden, bei uns: 0.
 
 React versucht nur die Komponente, die sich verändert hat bzw. neu erzeugt wurde zu rendern.
 
