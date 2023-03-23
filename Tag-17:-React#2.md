@@ -10,7 +10,7 @@ Oder per Rechtsklick auf die Version.
 Rechts oben erscheint Symbol für (rotes Viereck + start).
 
 
-# Aufbau Rock&Marty Gallery
+# Aufbau Rick&Morty Gallery
 
 ## Gallery
 mappen + key vergeben für die eineindeutige Zuordnung + Typ für props definieren.
@@ -32,4 +32,58 @@ Definiert Überschrift, enthaltene Logos etc.
 Aufruf von Header und Gallery
 
 ## Import und Export nicht vergessen!
+
+
+# React Buttons
+
+´´´<button onClick={() => {console.log.("click")}}>Knopf<button/>´´´
+
+--> sichtbar im Browser, Entwickleransicht
+
+´´´function onButtonClick(){
+console.log("Click")
+}
+return (
+<button onClick={onButtonClick}>Knopf<button/>
+)´´´
+
+Timer mit einbauen
+
+´´´
+let times = 0
+
+function onButtonClick(){
+times = times +1
+console.log("Click", times)
+}
+return (
+<Hallo/>
+<p>{times}</p>
+<button onClick={onButtonClick}>Knopf<button/>
+)´´´
+
+ABER: let Variabel funktioniert an dieser Stelle nicht!
+Man braucht ´´´useState()´´´ Funktion. Dieser muss ein Initialwert mitgegeben werden, bei uns: 0.
+
+React versucht nur die Komponente, die sich verändert hat bzw. neu erzeugt wurde zu rendern.
+
+´´´const[times, setTimes] = useState(0)
+
+function onButtonClick(){
+setTimes(times + 1)
+console.log("Click", times)
+}
+
+return (
+<div>
+<Hallo/>
+<p>{times}</p>
+<button onClick={onButtonClick}>Knopf<button/>
+</div>
+)´´´
+
+Alles was dynamisch sein soll, muss mit einem useState() programmiert werden. Dabei wird IMMER eine Variabel und ein Setter in eckigen Klammern mit angegeben!
+
+´´´const [Variabel, Setter] = useState(Initialwert)´´´
+
 
