@@ -109,3 +109,7 @@ Der Parameter value="" muss hier beachtet werden. Wenn dieser keinen Inhalt hat
 3. Werte speichern über den Setter
 
 setText(event.target.value)
+
+# React Callback Funktionen
+
+
