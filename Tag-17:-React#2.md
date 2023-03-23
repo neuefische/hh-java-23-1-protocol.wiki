@@ -47,22 +47,22 @@ console.log("Click")
 }
 return (
 <button onClick={onButtonClick}>Knopf<button/>
-)
+)```
 
 
 2. Timer mit einbauen
 
 
 ```let times = 0
-`````````function onButtonClick(){`````````
-````````> `times = times +1`````````
-````````> `console.log("Click", times)`````````
-`````````}`````````
-`````````return (`````````
-````````> `<Hallo/>`````````
-````````> `<p>{times}</p>`````````
-````````> `<button onClick={onButtonClick}>Knopf<button/>`````````
-`````````)`````````
+function onButtonClick(){
+times = times +1
+console.log("Click", times)
+}
+return (
+<Hallo/>
+<p>{times}</p>
+<button onClick={onButtonClick}>Knopf<button/>
+)```
 
 
 ABER: let Variabel funktioniert an dieser Stelle nicht!
@@ -72,10 +72,10 @@ React versucht nur die Komponente, die sich verändert hat bzw. neu erzeugt wurd
 
 `const[times, setTimes] = useState(0)`
 
-`function onButtonClick(){`
+```function onButtonClick(){`
 > `setTimes(times + 1)`
 > `console.log("Click", times)`
-`}`
+`}```
 
 `return (`
 > `<div>`
