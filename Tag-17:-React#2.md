@@ -88,4 +88,24 @@ Alles was dynamisch sein soll, muss mit einem useState() programmiert werden. Da
 
 > const [Variabel, Setter] = useState(Initialwert)
 
+# React Input mit useState()
 
+
+
+```<input/>```
+```const[test, setText] = useState("")```
+```<input value={text}/>```
+
+2. Event einfügen mit einem HTML Input Check
+
+```function onTextChange(event: ChangeEvent<HTMLInputElement>){
+
+}
+```<input value={text} onChange={onTextChange}/>```
+
+Das Dropdown Menü der Entwickleransicht target ist das Input Feld auf der Website. 
+Der Parameter value="" muss hier beachtet werden. Wenn dieser keinen Inhalt hat
+
+3. Werte speichern über den Setter
+
+setText(event.target.value)
