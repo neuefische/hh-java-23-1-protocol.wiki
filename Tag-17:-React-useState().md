@@ -45,6 +45,9 @@ Man braucht die `useState()` Funktion. Dieser muss ein Initialwert mitgegeben we
 
 React versucht immer nur die Komponente, die sich verändert hat bzw. neu erzeugt wurde zu rendern.
 
+## Ansicht im Browser (ohne Styling)
+
+![image](https://user-images.githubusercontent.com/125737210/227303253-47e65f3f-babb-482b-8469-3891753c2711.png)
 
 
 
