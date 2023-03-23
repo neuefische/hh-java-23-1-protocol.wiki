@@ -5,27 +5,27 @@
 
 Das "click" ist sichtbar im Browser, "Untersuchen"-Ansicht
 
-
-`function onButtonClick(){console.log("Click")}
-return (
-<button onClick={onButtonClick}>Knopf<button/>
-)
-`
-
-
 **2. Timer einbauen mit useState()**
+
 Die let Variabel funktioniert an dieser Stelle nicht!
 Man braucht die `useState()` Funktion. Dieser muss ein Initialwert mitgegeben werden, bei uns: 0.
 
 `const[times, setTimes] = useState(0)`
 
-**3. Funktion bauen, um bei jedem Click hochzuzählen**
+**3. Funktion bauen, um bei jedem Click hochzuzählen bzw. runterzuzählen**
 `
     function onButtonClickIncrease() {
         setTimes(times+1)
         console.log("Click", times)
     }
 `
+
+function onButtonClickDecrease() {
+        setTimes(times - 1)
+        console.log("Unclick", times)
+    }
+
+4. 
 
 React versucht immer nur die Komponente, die sich verändert hat bzw. neu erzeugt wurde zu rendern.
 
