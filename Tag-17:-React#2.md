@@ -69,20 +69,20 @@ Man braucht ```useState()``` Funktion. Dieser muss ein Initialwert mitgegeben we
 
 React versucht nur die Komponente, die sich verändert hat bzw. neu erzeugt wurde zu rendern.
 
-```const[times, setTimes] = useState(0)
+`const[times, setTimes] = useState(0)`
 
-function onButtonClick(){
-setTimes(times + 1)
-console.log("Click", times)
-}
+`function onButtonClick(){`
+> `setTimes(times + 1)`
+> `console.log("Click", times)`
+`}`
 
-return (
-<div>
-<Hallo/>
-<p>{times}</p>
-<button onClick={onButtonClick}>Knopf<button/>
-</div>
-)```
+`return (`
+> `<div>`
+> > `<Hallo/>`
+> > `<p>{times}</p>`
+> > `<button onClick={onButtonClick}>Knopf<button/>`
+> `</div>`
+`)`
 
 Alles was dynamisch sein soll, muss mit einem useState() programmiert werden. Dabei wird IMMER eine Variabel und ein Setter in eckigen Klammern mit angegeben!
 
