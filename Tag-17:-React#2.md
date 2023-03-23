@@ -41,14 +41,14 @@ Aufruf von Header und Gallery
 
 --> Das "click" ist sichtbar im Browser, Entwickleransicht
 
-```
-function onButtonClick(){
-console.log("Click")
-}
-return (
-<button onClick={onButtonClick}>Knopf<button/>
-)
-```
+
+`function onButtonClick(){`
+`console.log("Click")`
+`}`
+`return (`
+`<button onClick={onButtonClick}>Knopf<button/>`
+`)`
+
 
 2. Timer mit einbauen
 
@@ -64,6 +64,7 @@ return (
 > `<p>{times}</p>`
 > `<button onClick={onButtonClick}>Knopf<button/>`
 `)`
+
 
 ABER: let Variabel funktioniert an dieser Stelle nicht!
 Man braucht ```useState()``` Funktion. Dieser muss ein Initialwert mitgegeben werden, bei uns: 0.
