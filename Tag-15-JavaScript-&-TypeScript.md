@@ -49,7 +49,7 @@ Das Ergebnis ist in diesem Fall nicht 11, null oder etwas in der Art, sondern 38
 <br>
 ## Basic Comands in JS<br>
 <br>
-* <s>var<s/>, let, const >>> var sollte nicht mehr verwendet werden und durch let und const ersetzt werden.<br>
+* <s>var</s>, let, const >>> var sollte nicht mehr verwendet werden und durch let und const ersetzt werden.<br>
 let ist veränderbar (kann überschrieben werden) const ist eine Konstante und kann daher nicht verändert werden.<br>
 * functions >>> um Funktionen zu schreiben.<br>
 * console >>> um z.B. ein print.out auf der Konsole zu machen.<br>
