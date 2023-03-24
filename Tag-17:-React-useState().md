@@ -55,18 +55,18 @@ React versucht immer nur die Komponente, die sich verändert hat bzw. neu erzeug
 
 `<input/>` erstellt ein Eingabefeld ohne Funktion und ohne Zugriff auf den getippten Inhalt.
 
-1. Input Feld mit Funktion
+## 1. Input Feld mit useState() verbinden
 
 `const[text, setText] = useState("")` speichert die getippten Inhalte ab.
 
-`<input value={text}/>` verbindet useState() und das Eingabefeld
+`<input value={text}/>` verbindet useState() und das Eingabefeld. der Value `text` ist ein String.
 
-`onChange={onTextChange}` ruft bei einer Eingabe `onChange` (weil sich der Wert im Eingabefeld nun ändert) die Funktion `onTextChange` auf.
+`onChange={onTextChange}` ruft bei einer Eingabe (`onChange` , weil sich der Wert im Eingabefeld nun ändert) die Funktion `onTextChange` auf.
  
  Um Zugriff auf den Setter `setText` zu erhalten, braucht man eine Funktion mit einem Event.
 
 
-2. Event einfügen mit einem HTML Input Check
+## 2. Event einfügen mit einem HTML Input Check
 
 Der Parameter, der mit an die Funktion geliefert wird, ist ein `event`. Um den richtigen Eventtyp herauszufinden, kann man zunächst den Typ string (oder irgendeinen anderen "falschen" Typ eingeben). Die Fehlermeldung gibt Hinweis auf den korrekten Typ, in diesem Fall `<HTMLInputElement>`.
  
@@ -74,7 +74,7 @@ Der Parameter, der mit an die Funktion geliefert wird, ist ein `event`. Um den r
 
 }`
 
-3. Werte speichern über den Setter
+## 3. Werte speichern über den Setter
 
 Website --> untersuchen --> das Dropdown Menü `target` meint das Input Feld auf der Website. Der Parameter `value=""` muss hier beachtet werden. Wenn dieser keinen Inhalt hat, muss der Wert noch über einen Setter in die Funktion gespeichert werden.
 
