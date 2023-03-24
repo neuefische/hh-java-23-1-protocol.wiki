@@ -62,6 +62,15 @@ React versucht immer nur die Komponente, die sich verändert hat bzw. neu erzeug
 `<input value={text}/>` verbindet useState() und das Eingabefeld. der Value `text` ist ein String.
 
 `onChange={onTextChange}` ruft bei einer Eingabe (`onChange` , weil sich der Wert im Eingabefeld nun ändert) die Funktion `onTextChange` auf.
+
+Der gesamte Return sieht aus wie folgt:
+
+    return (
+        <div className="App">
+            <p>{times}</p>
+            <input value={text} onChange={onTextChange}/>
+        </div>
+    )
  
  Um Zugriff auf den Setter `setText` zu erhalten, braucht man eine Funktion mit einem Event.
 
@@ -70,9 +79,7 @@ React versucht immer nur die Komponente, die sich verändert hat bzw. neu erzeug
 
 Der Parameter, der mit an die Funktion geliefert wird, ist ein `event`. Um den richtigen Eventtyp herauszufinden, kann man zunächst den Typ string (oder irgendeinen anderen "falschen" Typ eingeben). Die Fehlermeldung gibt Hinweis auf den korrekten Typ, in diesem Fall `<HTMLInputElement>`.
  
-`function onTextChange(event: ChangeEvent<HTMLInputElement>){
-
-}`
+`function onTextChange(event: ChangeEvent<HTMLInputElement>){ }`
 
 ## 3. Werte speichern über den Setter
 
@@ -80,6 +87,11 @@ Website --> untersuchen --> das Dropdown Menü `target` meint das Input Feld auf
 
 `setText(event.target.value)` 
 
+Die gesamte Funktion sieht aus wie folgt:
+
+    function onTextChange(event: ChangeEvent<HTMLInputElement>){
+        setText(event.target.value)
+    }
 
 # React Callback Funktionen
 
