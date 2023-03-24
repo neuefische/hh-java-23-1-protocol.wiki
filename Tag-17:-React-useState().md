@@ -95,4 +95,31 @@ Die gesamte Funktion sieht aus wie folgt:
 
 # React Callback Funktionen
 
+Um Informationen von der App in Komponenten zu übergeben, verwendet man `props`.
+Um Informationen von den Komponenten in die App zu übergeben, verwendet man **Callback Funktionen**.
+Es handelt sich dabei um ganz normale Funktionen, die von der App in die Komponente übergeben werden und dort im type mit definiert werden.
+
+1. Input Bar auslager in Komponente ActionBar
+2. onTextChange Funktion an ActionBar übergeben
+3. onTextChange Rückgabewert im Typ ActionBarProps definieren
+4. Informationen werden von der ActionBar an die App/ in die onTextChange Funktion zurückgegeben.
+
+<img width="664" alt="Bildschirm­foto 2023-03-23 um 11 49 27" src="https://user-images.githubusercontent.com/125737210/227459718-5725ff3b-55ea-4652-9345-3a4b8c4590d3.png">
+
+
+## Filterfunktion mit einfügen
+
+Es gibt 2 Möglichkeiten:
+<img width="1182" alt="Bildschirm­foto 2023-03-23 um 14 20 36" src="https://user-images.githubusercontent.com/125737210/227460052-460f9844-179d-4525-87a0-61c0107a7b22.png">
+
+ODER
+
+<img width="498" alt="Bildschirm­foto 2023-03-23 um 14 22 36" src="https://user-images.githubusercontent.com/125737210/227460120-f6d0ee5a-abe3-440f-af70-08dfbfa14281.png">
+
+### Berücksichtigung Groß-/Kleinschreibung
+
+Um jegliche Eingabe im Input-Feld interpretieren zu können, wird die `filteredCharacters` Konstante angelegt, welche alle Namen und den eingegebenen Text im Input-Feld als Kleinschreibung interpretiert.
+
+
+
 
