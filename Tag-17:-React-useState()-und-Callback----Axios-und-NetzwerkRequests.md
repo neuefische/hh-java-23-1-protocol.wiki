@@ -120,6 +120,35 @@ ODER
 
 Um jegliche Eingabe im Input-Feld interpretieren zu können, wird die `filteredCharacters` Konstante angelegt, welche alle Namen und den eingegebenen Text im Input-Feld als Kleinschreibung interpretiert.
 
+### Axios und NetzwerkRequests
 
+Um die Daten einer API nicht aufwendig durch Copy & Paste zu erhalten, kann man einen NetzwerkRequest verwenden. In diesem Bespiel wird hierfür die externe Libary "Axios" als Hilfsmittel verwendet. 
 
+![Bildschirmfoto 2023-03-27 um 08 57 52](https://user-images.githubusercontent.com/126389179/227863950-78b45ef7-9522-4336-b81c-ad5e132a40ee.png)
 
+Um Axios zu installieren gibt man im package.json zunächst "axios" ein, hierauf schlägt IntelliJ einem direkt Axios vor. Anschließend wählt man die oben aufgeführte Version aus. 
+
+![Bildschirmfoto 2023-03-27 um 09 00 03](https://user-images.githubusercontent.com/126389179/227864393-02154d92-5b96-4ae5-b4a5-affa16029690.png)
+
+Hat man dies erfolgreich getan, nutzt man den Terminal um hier mit dem Befehl "npm install axios" axios zu installieren. WICHTIG: zur Sicherheit vorher den "ls" Befehl nutzen, um sicherzustellen, dass man sich im richtigen Ordner befindet (wird doch package.json aufgeführt, ist alles richtig). 
+
+![Bildschirmfoto 2023-03-27 um 09 02 48](https://user-images.githubusercontent.com/126389179/227864965-cf84c14b-4c6b-41b3-bce9-c75864f84439.png)
+
+Da wir mit axios dynamische Daten speichern möchten, müssen wir auch hiefür ein neues useState() erstellen. Damit der Computer weiß, dass es sich um eine Liste handelt, kann man hier als Initialwert eine leere Liste angeben. Dafür fügt man in die Klammern noch eine leere Liste ein ( useState([]). 
+
+![Bildschirmfoto 2023-03-27 um 09 05 35](https://user-images.githubusercontent.com/126389179/227865569-f7842db0-491b-4572-bad8-cc5166d1bb2d.png)
+
+Damit die filteredCharacters Methode zudem noch weiß was sie abspeichern soll, wird der useState() Methode noch ein <Character[]> hinzugefügt.
+
+## asynchrone und synchrone Netzwerkrequests
+
+Bei synchroner Kommunikation wird erst auf die Antwort gewartet und erst dann die nächsten Schritte ausgeführt, bei asynchroner Kommunikation, wird der Rest auch ausgeführt, bevor die Antwort erhalten wurde. Aus diesem Grund (um das Einfrieren einer Seite zu vermeiden) wird bei NetzwerkRequests immer die asynchrone Kommunikationsform verwendet. 
+
+![Bildschirmfoto 2023-03-27 um 09 13 54](https://user-images.githubusercontent.com/126389179/227867419-f27adde9-354f-4cd0-af4c-bdfdcc11d0b4.png)
+(fertig geschriebene Netzwerkrequest - in diesem Fall mit einem Get-Request) 
+
+Durch das setCharacters wird garantiert, dass die Daten anschließend im useState() gespeichert werden. Um diesen Request nur einmal auszuführen und nicht endlos oft, muss zusätzlich eine useEffect() Funktion erstellt werden. 
+![Bildschirmfoto 2023-03-27 um 09 19 40](https://user-images.githubusercontent.com/126389179/227868730-0c556c69-86c5-465b-8c54-5782911dc106.png)
+Durch den leere Dependency Array als Anfangswert wird die Funktion loadAllCharacters() nun nur ein einziges mal aufgerufen. Genau wie beliebig viele UseState() Funktionen erstellt werden können, können dementsprechend auch beliebig viele useEffect() Funktionen erstellt werden. Sollte der NetzwerkRequest (druch bspw. einen Typo) fehlschlagen, kann man zusätzlich einen .catch einfügen. 
+
+![Bildschirmfoto 2023-03-27 um 09 25 38](https://user-images.githubusercontent.com/126389179/227870075-d4226a9c-41be-4345-9c87-93bc39826681.png)
