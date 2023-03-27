@@ -140,7 +140,7 @@ Da wir mit axios dynamische Daten speichern möchten, müssen wir auch hiefür e
 
 Damit die filteredCharacters Methode zudem noch weiß was sie abspeichern soll, wird der useState() Methode noch ein <Character[]> hinzugefügt.
 
-## asynchrone und synchrone Netzwerkrequests
+###  asynchrone und synchrone Netzwerkrequests
 
 Bei synchroner Kommunikation wird erst auf die Antwort gewartet und erst dann die nächsten Schritte ausgeführt, bei asynchroner Kommunikation, wird der Rest auch ausgeführt, bevor die Antwort erhalten wurde. Aus diesem Grund (um das Einfrieren einer Seite zu vermeiden) wird bei NetzwerkRequests immer die asynchrone Kommunikationsform verwendet. 
 
