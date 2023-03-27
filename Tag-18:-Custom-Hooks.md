@@ -69,7 +69,7 @@ export default function useTodos() {
             .catch(console.error)
     }
 
-    return **{todos, addTodo, updateTodo, deleteTodo}**
+    return {todos, addTodo, updateTodo, deleteTodo}
 }
 
 ```
