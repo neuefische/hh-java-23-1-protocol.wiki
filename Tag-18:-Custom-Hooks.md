@@ -4,7 +4,8 @@
 
 
 ## Custom Hooks
-Wir können eigene Hooks erstellen.
+React Hooks bieten die Möglichkeit, State und andere React-Funktionen in Functional Components zu nutzen, was bisher nur in Class Components möglich war.
+Wir können eigene Hooks erstellen. Sie stellen eine tolle Möglichkeit dar, Logik wiederverwendbar zu machen.
 Best Practive ist, dass die Custom Hooks ebenso wie die Standard Hooks mit dem Keyword "use" beginnen.
 
 Bsp Todo:
