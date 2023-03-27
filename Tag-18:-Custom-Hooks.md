@@ -94,5 +94,10 @@ function App() {
 
 ```
 
+##### Für mehr über Destructuring:
 
-###### Lösung Musteraufgabe Frontend: https://github.com/Flooooooooooorian/hh-23-1-todo
+https://www.geeksforgeeks.org/destructuring-of-props-in-reactjs/ oder
+https://www.w3schools.com/react/react_es6_destructuring.asp
+
+##### Lösung Musteraufgabe Todo
+https://github.com/Flooooooooooorian/hh-23-1-todo
