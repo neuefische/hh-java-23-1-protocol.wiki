@@ -31,15 +31,15 @@ Bsp.: Eine Namens-Liste wird kopiert und um einen weiteren Namen erweitert
 ### Spreading bei Objekten
 Vereinfacht das Übertragen von Attribut-Werten eines Quell-Objekts an ein Ziel-Objekt.
 ```
-const quelle: {attributA: "Wert A", attributB: "Wert B"}
-const ziel: Person = {...quelle}
+const quelle = {attributA: "Wert A", attributB: "Wert B"}
+const ziel = {...quelle}
 ```
 
 Anders als bei Listen kann kein neues Attribut hinzugefügt werden.
 Werden vorhandene Attribute - durch ein Komma separiert - verwendet, wird der Attribut-Wert geändert.
 ```
-const quelle: Person = {attributA: "Wert A", attributB: "Wert B"}
-const ziel: Person = {...quelle, attributB: "Neuer Wert"}
+const quelle = {attributA: "Wert A", attributB: "Wert B"}
+const ziel = {...quelle, attributB: "Neuer Wert"}
 ```
 
 Bsp.: Eine Person wird kopiert und das Attribut Job wird geändert
