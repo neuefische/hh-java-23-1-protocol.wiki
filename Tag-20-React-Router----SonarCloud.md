@@ -76,7 +76,7 @@ Unsere "Einkaufsliste":
 
 > > **sonar-project.properties**
 
-### 1. [Neues Projekt](https://sonarcloud.io/projects/create) als Monorepo aufsetzen
+#### 1. [Neues Projekt](https://sonarcloud.io/projects/create) als Monorepo aufsetzen
 .
 .
 .Screenshots folgen.
