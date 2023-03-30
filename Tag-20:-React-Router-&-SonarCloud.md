@@ -20,8 +20,7 @@ Die Syntax sieht vereinfacht so aus:
 </BrowserRouter>
 ```
 
-`<BrowserRouter>` gibt es nur 1x im Projekt, ist für die ganze Navigierung zuständig. Dadurch wird das clientseitige Routing für unsere Web-App aktiviert. Die 'App.tsx' (main) ist unser Einstiegspunkt. 
-
+* `<BrowserRouter>` gibt es nur 1x im Projekt, ist für die ganze Navigierung zuständig. Dadurch wird das clientseitige Routing für unsere Web-App aktiviert. Die 'App.tsx' (main) ist unser Einstiegspunkt. 
 * `<Routes>` ist eine Gruppierung von Routen
 * `<Route>` Unterseite unserer Seite
 * `path` die URL unserer Seite
