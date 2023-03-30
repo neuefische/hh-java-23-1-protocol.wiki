@@ -75,7 +75,7 @@ Unsere "Einkaufsliste":
 > > > > **sonar-backend.yml (leer erstellen!)** <br> 
 > > > > **sonar-frontend.yml (leer erstellen!)**
 
-> > **sonar-project.properties**
+> > **sonar-project.properties (leer erstellen!)**
 
 ### Step 1. [Neues Projekt](https://sonarcloud.io/projects/create) als Monorepo aufsetzen
 .
