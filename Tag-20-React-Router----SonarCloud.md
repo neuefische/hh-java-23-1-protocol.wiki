@@ -69,10 +69,10 @@ Unsere "Einkaufsliste":
 > Project Folder <br>
 > > Backend Folder <br>
 > > Frontend Folder <br>
-> > **.github Folder (erstellen!)**
+> > **.github Folder (manuell erstellen!)**
 
-> > > **sonar-backend.yml <br>**
-> > > **sonar-frontend.yml**
+> > > **sonar-backend.yml (leer erstellen!)** <br> 
+> > > **sonar-frontend.yml (leer erstellen!)**
 
 > > **sonar-project.properties**
 
