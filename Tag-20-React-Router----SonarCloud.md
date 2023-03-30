@@ -70,9 +70,10 @@ Unsere "Einkaufsliste":
 > > Backend Folder <br>
 > > Frontend Folder <br>
 > > **.github Folder (manuell erstellen!)**
+> > > **.workflows Folder** erstellen (ggf. von GitHub Actions mit Maven-Setup schon vorhanden)
 
-> > > **sonar-backend.yml (leer erstellen!)** <br> 
-> > > **sonar-frontend.yml (leer erstellen!)**
+> > > > **sonar-backend.yml (leer erstellen!)** <br> 
+> > > > **sonar-frontend.yml (leer erstellen!)**
 
 > > **sonar-project.properties**
 
