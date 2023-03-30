@@ -1,21 +1,20 @@
 # React-Router
-Bisher war die ganze Webseite auf 1 Seite. Mit [React-Router](www.reactrouter.com) und dem Befehl `npm install react-router-dom localforage match-sorter sort-by` im Terminal laden wir das Tool herunter und können nun beliebig viele Pfade und Unterseiten erstellen.
+[Link zu Folien](https://neuefische.github.io/hh-java-23-1-slides/5-React/2-React-router/)
+Bisher war die ganze Webseite auf 1 Seite. Mit [React-Router](www.reactrouter.com) und dem Befehl `npm install react-router-dom` im Terminal laden wir das Tool herunter und können nun beliebig viele Pfade und Unterseiten erstellen.
 
 Die Syntax sieht vereinfacht so aus:
 
 ```
 <BrowserRouter>
   <Routes>
-     <Route path='/Unterseite'/>
+     <Route path='/Komponente'/>
 
-     <Route path='/Unterseite/UnterUnterseite'/>
+     <Route path='/Komponente/Komponente'/>
 
-     <Route path='/Unterseite/UnterUnterseite'
+     <Route path='/Komponente/Komponente'
      element={<Funktion funktion={objekt} funktion={objekt}/>}/>
 
-     <Route path='/Unterseite/:variabel' element={<Funktion/>}/>
-
-     <Route path='/Unterseite/UnterUnterseite/UnterUnterUnterseite'/>
+     <Route path='/Komponente/:variabel' element={<Funktion/>}/>
   </Routes>     
 </BrowserRouter>
 ```
@@ -43,7 +42,7 @@ In den Seiten navigieren wir hin und her mit Links und der Navigate Funktion und
 `<Route path='/todos/:id element={<TodoDetail />}/>`
 Durch die Pfadvariable landen wir mit unserer Id auf die Seite.
 
-Um auf die Id zugreifen zu können, brauchen wir den React-Hook useParams(). Dann brauchen wir den Axios-Netzwerkrequest, um die Id auszulesen und erstellen dabei gleich eine Fehlermeldung mit Toast.
+Um auf die Id zugreifen zu können, brauchen wir den React-Hook useParams(), die wird genutzt, um Variablen aus der URL zu lesen. Dann nutzen wir den Axios-Netzwerkrequest, um die Id auszulesen und erstellen dabei gleich eine schicke Fehlermeldung mit Toast.
 
 ![Bildschirm­foto 2023-03-30 um 08 40 26](https://user-images.githubusercontent.com/43986420/228750899-a68d324b-ab4e-44b8-84b7-8de727f63292.png)
 
