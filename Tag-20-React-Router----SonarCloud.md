@@ -84,7 +84,7 @@ Unsere "Einkaufsliste":
 .
 
 
-[Video-Anleitung aus dem Bootcamp] (https://www.youtube.com/watch?v=gXXks10PI6E&list=PL8T0asp7R_W96hUokpspIPpExaSv39ny6&index=57)
+[Video-Anleitung aus dem Bootcamp](https://www.youtube.com/watch?v=gXXks10PI6E&list=PL8T0asp7R_W96hUokpspIPpExaSv39ny6&index=57)
 
 
 
