@@ -59,6 +59,33 @@ Unsere "Einkaufsliste":
 
 
 
+***
+# Code Analyse mit Sonar Cloud
+**SonarCloud** ist ein Dienst, um die Code-Qualität permanent während der kollaborativen Entwicklung analysieren zu lassen.
+
+## Step-by-Step Anleitung zum Konfigurieren von [SonarCloud](https://www.sonarsource.com/products/sonarcloud/) bei bestehendem GitHub Repo mit Front- und Backend:
+
+### 0. benötigte Ordnerstruktur im Projekt:
+> Project Folder <br>
+> > Backend Folder <br>
+> > Frontend Folder <br>
+> > **.github Folder (erstellen!)**
+
+> > > **sonar-backend.yml <br>**
+> > > **sonar-frontend.yml**
+
+> > **sonar-project.properties**
+
+### 1. [Neues Projekt](https://sonarcloud.io/projects/create) als Monorepo aufsetzen
+.
+.
+.Screenshots folgen.
+.
+.
+
+
+[Video-Anleitung aus dem Bootcamp] (https://www.youtube.com/watch?v=gXXks10PI6E&list=PL8T0asp7R_W96hUokpspIPpExaSv39ny6&index=57)
+
 
 
 
