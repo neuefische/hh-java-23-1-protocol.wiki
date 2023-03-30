@@ -1,5 +1,6 @@
 # React-Router
 [Link zu Folien](https://neuefische.github.io/hh-java-23-1-slides/5-React/2-React-router/)
+
 Bisher war die ganze Webseite auf 1 Seite. Mit [React-Router](www.reactrouter.com) und dem Befehl `npm install react-router-dom` im Terminal laden wir das Tool herunter und können nun beliebig viele Pfade und Unterseiten erstellen.
 
 Die Syntax sieht vereinfacht so aus:
@@ -19,13 +20,13 @@ Die Syntax sieht vereinfacht so aus:
 </BrowserRouter>
 ```
 
-<BrowserRouter> gibt es nur 1x im Projekt, ist für die ganze Navigierung zuständig. Dadurch wird das clientseitige Routing für unsere Web-App aktiviert. Die 'App.tsx' (main) ist unser Einstiegspunkt. 
+`<BrowserRouter>` gibt es nur 1x im Projekt, ist für die ganze Navigierung zuständig. Dadurch wird das clientseitige Routing für unsere Web-App aktiviert. Die 'App.tsx' (main) ist unser Einstiegspunkt. 
 
-<Routes> ist eine Gruppierung von Routen
-<Route> Unterseite unserer Seite
-path die URL unserer Seite
-element was auf der Seite dargestellt werden soll
-:variabel geben dynamische Pfade an
+`<Routes>` ist eine Gruppierung von Routen
+`<Route>` Unterseite unserer Seite
+`path` die URL unserer Seite
+`element` was auf der Seite dargestellt werden soll
+`:variabel` gibt dynamische Pfade an
 
 Beispiel:
 
