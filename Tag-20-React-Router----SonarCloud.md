@@ -65,7 +65,7 @@ Unsere "Einkaufsliste":
 
 ## Step-by-Step Anleitung zum Konfigurieren von [SonarCloud](https://www.sonarsource.com/products/sonarcloud/) bei bestehendem GitHub Repo mit Front- und Backend:
 
-### 0. benötigte Ordnerstruktur im Projekt:
+### Step 0. benötigte Ordnerstruktur im Projekt:
 > Project Folder <br>
 > > Backend Folder <br>
 > > Frontend Folder <br>
@@ -76,7 +76,7 @@ Unsere "Einkaufsliste":
 
 > > **sonar-project.properties**
 
-#### 1. [Neues Projekt](https://sonarcloud.io/projects/create) als Monorepo aufsetzen
+### Step 1. [Neues Projekt](https://sonarcloud.io/projects/create) als Monorepo aufsetzen
 .
 .
 .Screenshots folgen.
