@@ -1,5 +1,13 @@
 # Docker
 ## Was und warum:
+
+* Plattform um Apps in definierter Umgebung laufen zu lassen (Container)
+* Container wird aus Vorlage erstellt (Image)
+* Container wird auf Plattform ausgeführt
+
+<img width="769" alt="Screenshot 2023-04-03 at 12 35 03" src="https://user-images.githubusercontent.com/126061860/229485722-35e4a4cd-e9ed-44b6-b2b3-41b582bbfbae.png">
+
+
 Docker ist eine Open-Source-Plattform, die es Entwicklern ermöglicht, Anwendungen in Containern auszuführen, die unabhängig von der zugrunde liegenden Infrastruktur sind. 
 
 Ein Container ist ein standardisiertes Softwarepaket, das alle erforderlichen Komponenten enthält, um eine Anwendung auszuführen, einschließlich des Codes, der Laufzeitumgebung, der Bibliotheken und anderer Abhängigkeiten. 
@@ -9,6 +17,7 @@ Mit Docker können Entwickler Anwendungen in Container verpacken und bereitstell
 Link: https://www.docker.com/ (Achtung: Apple Chip auswählen)
 ## Wie steuern: 
 Via Benutzungsoberfläche, oder via Terminalbefehle. 
+## Wie einrichten: 
 
 Die wichtigsten Terminalbefehle: 
 
