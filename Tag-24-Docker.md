@@ -17,7 +17,6 @@ Mit Docker können Entwickler Anwendungen in Container verpacken und bereitstell
 Link: https://www.docker.com/ (Achtung: Apple Chip auswählen)
 ## Wie steuern: 
 Via Benutzungsoberfläche, oder via Terminalbefehle. 
-## Wie einrichten: 
 
 Die wichtigsten Terminalbefehle: 
 
@@ -28,3 +27,13 @@ Die wichtigsten Terminalbefehle:
 * docker rm: Löscht einen Docker-Container.
 * docker images: Zeigt eine Liste aller auf dem System vorhandenen Docker-Images an.
 * docker build: Erstellt ein Docker-Image aus einem Dockerfile.
+## Wie einrichten: 
+Um das Prgramm in Docker laufen lassen zu können, müssen wir ein Docker Image erstellen. Dazu bauen wir das gesamte Projekt in eine Datei. 
+### Frontend bauen
+In package.jsn Datei play-Symbol bei "build" klicken
+### /frontend/build/*  nach /backend/src/main/ressources/static/*  kopieren
+In backend/src/main/ressources neuen Ordner "static" erstellen
+Gesamten Inhalt des build Ordners im Frontend in den og. Ordner im Kackend kopieren
+### Backend bauen
+Erst "clean", dann "package" --> erstellt neue JAR Datei, welche jetzt Backend und Frontend beinhaltet
+### docker image bauen
