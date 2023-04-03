@@ -37,6 +37,14 @@ Gesamten Inhalt des build Ordners im Frontend in den og. Ordner im Kackend kopie
 ### Backend bauen
 Erst "clean", dann "package" --> erstellt neue JAR Datei, welche jetzt Backend und Frontend beinhaltet 
 ### docker image bauen
-Dockerfile im Hauptverzeichnis erstellen (new file - "Dockerfile") -> ist eine Art Gebrauchsanweisung. 
+Dockerfile im Hauptverzeichnis erstellen (new file - "Dockerfile") -> ist eine Art Gebrauchsanweisung: 
+
 ![Screenshot 2023-04-03 at 15 34 17](https://user-images.githubusercontent.com/126061860/229525639-fbd1908a-c408-44cf-8095-3c5865763282.png)
-Dateiname der JAR kann (wie im Screenshot oben) der Einfachkeit halber umbenannt werden. 
+
+Dateiname der JAR kann (wie im Screenshot oben) der Einfachkeit halber umbenannt werden (hier in "app"). 
+
+Dazu im der pom.xml den Namen app einfügen im build Bereich: 
+
+`<build>`
+`<finalName>app</finalName>`
+`</build>`
