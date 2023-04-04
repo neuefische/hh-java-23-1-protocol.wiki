@@ -63,7 +63,7 @@ jobs:
       name: production-fly.io
       url: https://driver-app.fly.dev                #hier die url angeben, unter der die app deployed wird, damit sie in github verlinkt wird
     env:                                             
-      FLY_API_TOKEN: ${{ secrets.FLY_API_KEY }}      #Müssen wir im Github Repository angeben unter secreeeeeee
+      FLY_API_TOKEN: ${{ secrets.FLY_API_KEY }}      # FLY_API_KEY Müssen wir im Github Repository angeben bei new repository secret(s.u.)
     steps:
       - uses: actions/checkout@v2
       - uses: actions/download-artifact@v2
