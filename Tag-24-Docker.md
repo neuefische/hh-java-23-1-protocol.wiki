@@ -48,3 +48,42 @@ Dazu im der pom.xml den Namen app einfügen im build Bereich:
 `<build>`
 `<finalName>app</finalName>`
 `</build>`
+
+# Fly
+nächster Schritt: veröffentlichen der App im Internet (App an einen Cloud-Anbieter schicken und sie auf deren Servern laufen lassen)
+
+-> mit dem Cloud-Anbieter Fly.io lassen sich Apps mit dem erstellten Dockerfile in wenigen Schritten deployen: 
+- kostenlos für bis zu drei Projekte, nicht so leistungsfähig wie die kostenpflichtigen Anbieter, aber für kleinere Projekte ausreichend
+- auf fly.io einen Account anlegen (hierzu wird eine Kreditkarte benötigt) 
+- Dashboard: hier findet man alle Informationen und verschiedene Funktionen
+- auf "Launch an App" klicken
+- wählen, welche App erstellt werden soll: Docker-App
+- man wird weitergeleitet zur entsprechenden Anleitung: Deploy via Dockerfile
+
+## Installation Homebrew und Flyctl
+- um die CLI-Befehle von fly nutzen zu können, muss zunächst 'Homebrew' installiert werden
+- hierzu den entsprechenden Code von der [Homebrew-Page](https://brew.sh/index_de) kopieren und im Terminal laufen lassen 
+- man kann ganz einfach checken, ob es installiert ist, indem man 'brew' einmal ins Teminal eingibt; ist es installiert werden verschiedene brew-CLI-Befehle im Terminal vorgeschlagen, wie man es nutzen kann
+- bei Fehlermeldungen bei der Installation werden im Terminal Befehle angezeigt, um den Fehler zu beheben
+- flyctl installieren über brew: * brew install flyctl
+- bei Problemen evtl. Terminal nochmal neu starten und auf Vorschläge im Terminal achten
+
+## Deploy via Dockerfile
+- in intellij das Termnial öffnen (dann ist man gleich im richtigen Ordner-Verzeichnis)
+- einloggen mit: * fly login (oder: flyctl auth login)
+- zur Veröffentlichung einer neuen App: * fly launch
+- Dockerfile sollte dann direkt gefunden werden ('Detected a Dockerfile App')
+- eindeutigen App-Namen festlegen (muss eindeutig sein, da später URL auch so heißt)
+- Server-Standort wählen (irgendwas in der Nähe): z. B. Amsterdam (Achtung: Frankfurt nicht kostenlos!)
+- die nächsten drei Abfragen mit 'nein' beantworten
+
+![Screenshot 2023-04-04 at 1 53 18 AM](https://user-images.githubusercontent.com/118136613/229651566-b465e170-2688-4380-9c79-4995c5a44566.png)
+- veröffentlichen mit 'ja' bestätigen
+- es wird nun automatisch Image und Container erstellt und hochgeladen (kann einige Minuten dauern)
+- wenn alles geklappt hat, erscheint die Meldung 'deployed successfully'
+- App jetzt auf dem Dashboard (bei fly.io) sichtbar
+- unter Hostname findet man die URL, über diese kann die App nun im Internet angezeigt werden
+- nachträgliche Namensänderungen sind nicht möglich (dann löschen und neu erstellen)
+
+- andere Cloud-Anbieter: z. B. AWS, Google, sind allerdings nicht kostenlos
+
