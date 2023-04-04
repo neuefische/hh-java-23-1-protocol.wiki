@@ -29,13 +29,17 @@ Die wichtigsten Terminalbefehle:
 * docker build: Erstellt ein Docker-Image aus einem Dockerfile.
 ## Wie einrichten: 
 Um das Programm in Docker laufen lassen zu können, müssen wir ein Docker Image erstellen. Dazu bauen wir das gesamte Projekt in eine Datei. 
+
 **Frontend bauen:**
 In package.jsn Datei play-Symbol bei "build" klicken
+
 **/frontend/build/*  nach /backend/src/main/ressources/static/*  kopieren:**
 In backend/src/main/ressources neuen Ordner "static" erstellen
 Gesamten Inhalt des build Ordners im Frontend in den og. Ordner im Backend kopieren
+
 **Backend bauen:**
 Erst "clean", dann "package" --> erstellt neue JAR Datei, welche jetzt Backend und Frontend beinhaltet 
+
 **Docker Image bauen:**
 Dockerfile im Hauptverzeichnis erstellen (new file - "Dockerfile") -> ist eine Art Gebrauchsanweisung: 
 
