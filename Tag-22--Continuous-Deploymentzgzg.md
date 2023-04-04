@@ -115,6 +115,38 @@ ESLint ist beim deployen strenger als sonst, dadurch können Warnungen, z.B. bei
 
 ------------------------------------------------------------------- 
 
+# MongoDB
+In der Docker App oben in der Suchleiste mongo eingeben und docker official image auswählen, zunächst pull und dann run 
+
+<img width="1382" alt="Bildschirmfoto 2023-04-05 um 00 50 02" src="https://user-images.githubusercontent.com/126075845/229939658-b5dc3354-4740-4431-a5f4-bd70b4508edc.png">
+
+------------------------------------------------------------------- 
+dann öffnet sich ein Fenster, da die Optional Settings auswählen und wie auf dem Bild ausfüllen (27017 ist der Standardport). 
+
+
+![Bildschirmfoto 2023-04-04 um 11 36 40](https://user-images.githubusercontent.com/126075845/229940278-f894e4d6-3362-4f1f-85d6-15a382dd1b0f.png)
+
+------------------------------------------------------------------- 
+Nächster Schritt: MongoDB Compass runterladen und installieren(Version für Apple-M1-Chip) und öffnen. Klick auf Connect.
+
+<img width="1068" alt="Bildschirmfoto 2023-04-05 um 01 05 28" src="https://user-images.githubusercontent.com/126075845/229941702-0e5a9742-c84c-41c3-bf0b-e66bba3dadef.png">
+------------------------------------------------------------------- 
+
+Klick auf Create
+
+<img width="604" alt="Bildschirmfoto 2023-04-05 um 01 24 51" src="https://user-images.githubusercontent.com/126075845/229943986-e503f7a3-10b8-4b14-be20-42866d7599b3.png">
+ 
+Klick auf ADD DATA, dann insert Document, um der Collection etwas hinzuzufügen
+
+<img width="762" alt="Bildschirmfoto 2023-04-05 um 01 29 32" src="https://user-images.githubusercontent.com/126075845/229944494-830648de-dfe3-4b68-869a-461d963403ec.png">
+
+
+
+
+
+
+------------------------------------------------------------------- 
+
 
 
 
