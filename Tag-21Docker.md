@@ -58,7 +58,7 @@ Dazu im der pom.xml den Namen app einfügen im build Bereich:
 # Fly
 nächster Schritt: veröffentlichen der App im Internet (App an einen Cloud-Anbieter schicken und sie auf deren Servern laufen lassen)
 
--> mit dem Cloud-Anbieter Fly.io lassen sich Apps mit dem erstellten Dockerfile in wenigen Schritten deployen: 
+-> mit dem Cloud-Anbieter [Fly.io](https://fly.io/) lassen sich Apps mit dem erstellten Dockerfile in wenigen Schritten deployen: 
 - kostenlos für bis zu drei Projekte, nicht so leistungsfähig wie die kostenpflichtigen Anbieter, aber für kleinere Projekte ausreichend
 - auf fly.io einen Account anlegen (hierzu wird eine Kreditkarte benötigt) 
 - Dashboard: hier findet man alle Informationen und verschiedene Funktionen
