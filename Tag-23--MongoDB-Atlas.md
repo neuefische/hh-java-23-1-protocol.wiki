@@ -11,7 +11,10 @@ MongoDB Atlas Anleitungsvideo [MongoDB Atlas](https://www.youtube.com/watch?v=sn
 <p><img width="800" alt="controller" src="https://user-images.githubusercontent.com/72189810/230156384-516ca824-4e1b-4ceb-aa8d-8360678f842d.png"></p>
 
 ## Schließlich testen wir unseren Code mit MongoDB Database
-<p><img width="1440" alt="Screenshot 2023-04-05 at 19 44 11" src="https://user-images.githubusercontent.com/72189810/230164466-362d06fd-7769-4a1f-a791-7fa507ae7ca5.png"></p>
+<p>
+<img width="1440" alt="Screenshot 2023-04-05 at 20 01 42" src="https://user-images.githubusercontent.com/72189810/230165236-c704ea71-9602-477e-84a5-3b8fca8b0742.png">
+
+</p>
 
 <p><img width="900" alt="Screenshot 2023-04-05 at 19 43 16" src="https://user-images.githubusercontent.com/72189810/230162249-9098ac57-1bb6-4055-855c-b0583e64f15c.png"></p>
 
