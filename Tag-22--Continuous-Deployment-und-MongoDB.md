@@ -1,7 +1,7 @@
 
 # Continous Deployment: 
 Wir wollen, dass unsere App automatisch deployed wird (bei uns auf fly.io), nachdem wir unsere Software weiterentwickelt und 
-### wenn wir auf den Mainbranch gemerged haben.
+###  auf den Mainbranch gemerged haben.
 Voraussetzung: Dockerfile ist im Hauptverzeichnis und App muss gelauncht sein.
 
 Dann:
