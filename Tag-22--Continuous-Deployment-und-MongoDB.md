@@ -170,7 +170,8 @@ Klick auf ADD DATA, dann insert Document, um der Collection etwas hinzuzufügen
 
 *Die Controller-Klasse erstellen wir regulär so wie wir es bis jetzt gemacht haben.
 
-<img width="299" alt="Bildschirm­foto 2023-04-06 um 09 27 08" src="https://user-images.githubusercontent.com/126148715/230311757-ddc93526-1ccb-4a39-8e05-19b438d8c08b.png">
+<img width="400" alt="Bildschirm­foto 2023-04-06 um 09 56 20" src="https://user-images.githubusercontent.com/126148715/230329018-002a03f4-c615-4e68-927c-cefea95252f4.png">
+
 
 * Als nächstes erstellen wir die Service-Klasse und erstellen einf private final von dem TodoRepo-Interface.
 
