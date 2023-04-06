@@ -157,7 +157,7 @@ Klick auf ADD DATA, dann insert Document, um der Collection etwas hinzuzufügen
 
 <img width="795" alt="Bildschirm­foto 2023-04-05 um 13 46 51" src="https://user-images.githubusercontent.com/126148715/230071335-3ce658f8-b5b4-45d5-9f9e-e87a295d9c55.png">
 
-* Wenn wir an einem Projekt arbeiten das wir zu einem früheren Zeitpunkt gestartet haben benötigen wir folgende MongoDB-Dependency:
+* Wenn wir an einem Projekt arbeiten das wir zu einem früheren Zeitpunkt gestartet haben benötigen wir folgende MongoDB-Dependency in unserer pom.xml:
 `<dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-web</artifactId>
