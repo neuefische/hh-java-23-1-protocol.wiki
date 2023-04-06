@@ -154,6 +154,7 @@ Klick auf ADD DATA, dann insert Document, um der Collection etwas hinzuzufügen
 <img width="795" alt="Bildschirm­foto 2023-04-05 um 13 42 28" src="https://user-images.githubusercontent.com/126148715/230071285-53ebea06-c259-4ead-8145-f272463faa0e.png">
 
 * Wir benötigen die Dependencies SpringWeb und zusätzlich noch die Spring Data MongoDB:
+
 <img width="795" alt="Bildschirm­foto 2023-04-05 um 13 46 51" src="https://user-images.githubusercontent.com/126148715/230071335-3ce658f8-b5b4-45d5-9f9e-e87a295d9c55.png">
 
 * Wenn wir an einem Projekt arbeiten das wir zu einem früheren Zeitpunkt gestartet haben benötigen wir folgende MongoDB-Dependency:
@@ -162,15 +163,21 @@ Klick auf ADD DATA, dann insert Document, um der Collection etwas hinzuzufügen
             <artifactId>spring-boot-starter-web</artifactId>
         </dependency>`
 * In der Datenklasse müssen wir die ID für Springboot als @Id deklarieren damit die "String Id;" auch als diese erkannt wird:
+
 <img width="299" alt="Bildschirm­foto 2023-04-06 um 09 27 08" src="https://user-images.githubusercontent.com/126148715/230305508-1b21db47-3f12-4181-ad42-fd7ee2ce9cf6.png">
+
 * Zusätzlich müssen wir die Klasse mit @Data versehen damit dort der Constructor und die Getter/Setter-Methoden erstellt werden.
 
 *Die Controller-Klasse erstellen wir regulär so wie wir es bis jetzt gemacht haben.
+
 <img width="299" alt="Bildschirm­foto 2023-04-06 um 09 27 08" src="https://user-images.githubusercontent.com/126148715/230311757-ddc93526-1ccb-4a39-8e05-19b438d8c08b.png">
 
 * Als nächstes erstellen wir die Service-Klasse und erstellen einf private final von dem TodoRepo-Interface.
+
 <img width="334" alt="Bildschirm­foto 2023-04-06 um 09 59 22" src="https://user-images.githubusercontent.com/126148715/230312487-89a580b8-8c9c-4e09-86b2-fb4e50f8b3f3.png">
 
 
 * Nun das Repository als Interface erstellen:
+
 <img width="427" alt="Bildschirm­foto 2023-04-06 um 10 06 06" src="https://user-images.githubusercontent.com/126148715/230314209-fd9cedbc-20da-458f-8cb4-598dd540fe77.png">
+
