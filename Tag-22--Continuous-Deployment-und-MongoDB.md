@@ -173,7 +173,7 @@ Klick auf ADD DATA, dann insert Document, um der Collection etwas hinzuzufügen
 <img width="400" alt="Bildschirm­foto 2023-04-06 um 09 56 20" src="https://user-images.githubusercontent.com/126148715/230329018-002a03f4-c615-4e68-927c-cefea95252f4.png">
 
 
-* Als nächstes erstellen wir die Service-Klasse und erstellen einf private final von dem TodoRepo-Interface.
+* Als nächstes erstellen wir die Service-Klasse und erstellen ein private final von dem TodoRepo-Interface.
 
 <img width="334" alt="Bildschirm­foto 2023-04-06 um 09 59 22" src="https://user-images.githubusercontent.com/126148715/230312487-89a580b8-8c9c-4e09-86b2-fb4e50f8b3f3.png">
 
