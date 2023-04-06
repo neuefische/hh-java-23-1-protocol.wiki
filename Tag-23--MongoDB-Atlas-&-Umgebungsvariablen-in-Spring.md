@@ -3,6 +3,9 @@ MongoDB Atlas stellt Kunden einen vollständig verwalteten Dienst in der global 
 
 MongoDB Atlas Anleitungsvideo [MongoDB Atlas](https://www.youtube.com/watch?v=sn71jqABQo8&list=PL8T0asp7R_W96hUokpspIPpExaSv39ny6&index=63)
 ## Dann müssen wir unsere Repository Klass umschreiben
+MongoRepository ist eine von Spring Data MongoDB bereitgestellte Schnittstelle, die eine Reihe von Methoden definiert, um häufige CRUD-Operationen (Erstellen, Lesen, Aktualisieren und Löschen) in einer MongoDB-Datenbank durchzuführen.
+
+Wir können direkt auf die Methoden der MongoRepository-Schnittstelle zugreifen, da es sich um eine Schnittstelle handelt und nicht um eine konkrete Klasse. In der Spring Framework verwenden wir normalerweise Schnittstellen, um eine Gruppe von Operationen zu deklarieren und dann von Spring automatisch die Implementierungen dieser Operationen zu generieren. In MongoRepository generiert Spring Data MongoDB automatisch die konkreten MongoDB-Operationen basierend auf den Namen und Parametern der Schnittstellenmethoden und mapped sie auf die MongoDB-Datenbank.
 1. Repository
 <p><img width="800" alt="repository" src="https://user-images.githubusercontent.com/72189810/230156355-b4794469-1799-4414-a6ef-ced01437ea65.png"></p>
 2. Service
