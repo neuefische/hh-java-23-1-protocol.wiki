@@ -166,7 +166,7 @@ Klick auf ADD DATA, dann insert Document, um der Collection etwas hinzuzufügen
 
 <img width="299" alt="Bildschirm­foto 2023-04-06 um 09 27 08" src="https://user-images.githubusercontent.com/126148715/230305508-1b21db47-3f12-4181-ad42-fd7ee2ce9cf6.png">
 
-* Zusätzlich müssen wir die Klasse mit @Data versehen damit dort der Constructor und die Getter/Setter-Methoden erstellt werden.
+* Zusätzlich müssen wir die Klasse noch mit der @Data Annotation versehen damit dort der Constructor und die Getter/Setter-Methoden erstellt werden.
 
 *Die Controller-Klasse erstellen wir regulär so wie wir es bis jetzt gemacht haben.
 
@@ -182,3 +182,29 @@ Klick auf ADD DATA, dann insert Document, um der Collection etwas hinzuzufügen
 
 <img width="427" alt="Bildschirm­foto 2023-04-06 um 10 06 06" src="https://user-images.githubusercontent.com/126148715/230314209-fd9cedbc-20da-458f-8cb4-598dd540fe77.png">
 
+* haben wir das Repo erstellt können wir die Methode in der Service-Klasse abändern, wir benötigen nicht mehr die getAll-Methode und reichen diese ans Repo weiter, da das Repo nun ein Interface ist, gibt es hier vorbestimmte Methoden die wir abfragen können.
+Um uns nun unsere Produkte anzeigen zu lassen nutzen wir nun die todoRepo.findAll Methode.
+
+* Als nächstes erstellt wir ein Post-Mapping in unserer Controller-Klasse mit einem @RequestBody, rufen diese wieder in der Serviceklasse auf und benutzen dann dort die repo.save Methode um ein Todo an unsere Datenbank weiterzugeben.
+
+<img width="359" alt="Bildschirm­foto 2023-04-08 um 11 44 40" src="https://user-images.githubusercontent.com/126148715/230714748-48551a73-38dc-4886-bfb0-b6eb7c80c686.png">
+
+* zum testen können wir im Postman nun per Post Todos hinzufügen und uns diese mit dem Get abrufen.
+
+<img width="740" alt="Bildschirm­foto 2023-04-08 um 11 48 17" src="https://user-images.githubusercontent.com/126148715/230714903-6733cc12-63a6-46aa-b624-6f782e4a208f.png">
+
+* schauen wir jetzt in unserem Kompass nach sehen wir dass dort eine Test-Datenbank steht in der wir unser soeben erstelltes Todo finden.
+(der Name der DB bezieht sich dann auf die Daten-Klasse die erstellt wurde)
+
+<img width="740" alt="Bildschirm­foto 2023-04-08 um 11 48 35" src="https://user-images.githubusercontent.com/126148715/230714934-8acfa5f6-1f96-41be-a458-58293f4bf6a5.png">
+
+ * um der Datenbank einen bestimmten Titel mitzugeben, müssen wir in die application.properties und dort
+`spring.data.mongodb.database="ausgewählterNameDerDb"`
+
+<img width="759" alt="Bildschirm­foto 2023-04-08 um 11 53 16" src="https://user-images.githubusercontent.com/126148715/230715074-a1b5bdb6-2e62-4846-a75b-03e83796d2a8.png">
+
+* Auch wenn unsere DB vorgefertigte Methoden mit der sie arbeitet können wir zusätzlich Methoden erstellen die im Hintergrund ausgeführt werden.  
+Wir können beispielsweise eine Methode erstellen die uns einer Liste aller Produkte desselben Namens mitgibt.
+Und eine in der wir alle mit einem bestimmten Name ausschließen möchten.
+
+<img width="601" alt="Bildschirm­foto 2023-04-08 um 12 02 38" src="https://user-images.githubusercontent.com/126148715/230715448-aced48d1-fcfa-42ae-90eb-6e68dc41a98f.png">
