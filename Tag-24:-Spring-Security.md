@@ -83,7 +83,7 @@ _Unter Header Token mit dem Key "X-XSRF-TOKEN" eintragen_
 ## Logout-Funktion
 
 ```
+.and()
 .logout()
 ```
 
-_.logout() ersetzt formLogin()_
