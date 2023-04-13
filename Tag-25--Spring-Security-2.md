@@ -41,7 +41,7 @@ const authenticated: boolean = props.user !== undefined && props.user !== 'anony
 
 ### Änderungen im Backend
 
-* Request im Controller erstellen (Request-Typ egal, empfohlen POST)
+* Request im Controller (UserController) erstellen (Request-Typ egal, empfohlen POST)
 ```
     @PostMapping("/login")
     public String login() {
