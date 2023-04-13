@@ -48,7 +48,7 @@ const authenticated: boolean = props.user !== undefined && props.user !== 'anony
         return SecurityContextHolder.getContext().getAuthentication().getName();
     }
 ```
-* Login-Fenster von Spring-Security deaktivieren im SecurityConfig file
+* Login-Fenster und Logout-Fenster von Spring-Security deaktivieren im SecurityConfig file
 * Cookie-Erstellung im SecurityConfig file auf ALWAYS setzen, damit ein Cookie erstellt wird und der User angemeldet bleibt (folgende Zeile im return der filterChain-Methode hinzufügen, bestenfalls nach der csrf-Zeile)
 ```
 .sessionManagement(session -> session.sessionCreationPolicy(SessionCreationPolicy.ALWAYS))
