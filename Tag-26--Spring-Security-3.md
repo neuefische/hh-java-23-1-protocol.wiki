@@ -13,6 +13,13 @@ Außerdem ist es wichtig den csrf Token mitzuschicken, sofern die Methode eine V
 
 ![Bildschirmfoto 2023-04-13 um 09 47 17](https://user-images.githubusercontent.com/126389179/231690725-bd4b78eb-b64b-4c0e-b500-924c719144d7.png)
 
+Dies ist die Dependency, um @WithMockUser erfolgreich hinzuzufügen:
+`<dependency>
+            <groupId>org.springframework.security</groupId>
+            <artifactId>spring-security-test</artifactId>
+            <scope>test</scope>
+        </dependency>`
+
 # Logout einrichten
 
 Hierbei fehlt nun nur noch der Button im Frontend:
