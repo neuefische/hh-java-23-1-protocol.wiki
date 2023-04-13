@@ -42,7 +42,7 @@ const authenticated: boolean = props.user !== undefined && props.user !== 'anony
 ### Änderungen im Backend
 
 * Request im Controller erstellen (Request-Typ egal, empfohlen POST)
-````
+```
     @PostMapping("/login")
     public String login() {
         return SecurityContextHolder.getContext().getAuthentication().getName();
