@@ -4,7 +4,6 @@ Durch das Hinzufügen der Annotation @WithMockUser ist das Testen mit einem eing
 
 ![Bildschirmfoto 2023-04-13 um 09 42 30](https://user-images.githubusercontent.com/126389179/231689210-7c3b41e9-ba49-43c9-af68-571e3b158781.png)
 
-
 Wird ein anonymer User getestet, sieht der Test entsprechend so aus:
 
 ![Bildschirmfoto 2023-04-13 um 09 44 41](https://user-images.githubusercontent.com/126389179/231689774-3f0edbe0-eabe-4211-b3d1-6ca4c51534a2.png)
@@ -62,10 +61,12 @@ https://react-hook-form.com
 ## Backend-Validierung
 Spring bietet eine Bibliothek für backend-Validierung. Dafür muss folgende Dependency in die pom.xml Datei eingefügt werden
  
-`<dependency>  `
-	`<groupId>org.springframework.boot</groupId> `
-    `<artifactId>spring-boot-starter-validation</artifactId> `
-`</dependency>`
+```
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-validation</artifactId>
+</dependency>
+```
 
 Spring bietet Annotationen für Eigenschaften im Datenmodell
 
