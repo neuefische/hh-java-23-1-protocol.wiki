@@ -35,7 +35,7 @@ Hierbei fehlt nun nur noch der Button im Frontend:
 
 Damit keine leeren Felder, Tippfehler, falsche Eingaben oder sogar vorsätzlicher Blödsinn in Datenbanken gespeichert werden, können Benutzereingaben vom front- und/oder backend aus validiert werden. Auch können Benutzer zur Eingabe von erforderlichen Informationen gezwungen werden. 
 
-Es wird empfohlen Benutzereingaben so wohl auf dem frontend zu validieren, als auch auf dem backend. Wenn Eingaben nur auf dem frontend validiert werden, könnte man trotzdem unrichtige Daten beispielsweise über Postman als backend schicken. 
+Es wird empfohlen Benutzereingaben so wohl auf dem frontend zu validieren, als auch auf dem backend. Wenn Eingaben nur auf dem frontend validiert werden, könnte man trotzdem unrichtige Daten beispielsweise über Postman ans backend schicken. 
 
 ## Frontend-Validierung
 Heute wurden zwei Möglichkeiten zur frontend-Validierung vorgestellt:
