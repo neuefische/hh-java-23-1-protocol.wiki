@@ -60,7 +60,7 @@ Anwendung der forEach() Methode mit lambda function als Übergabeparameter:
 
 In Java sind Streams eine leistungsstarke Funktion, die es ermöglicht, eine Sequenz von Objekten in einer Collection oder Array zu manipulieren und zu transformieren. Ein Stream kann als eine Folge von Daten betrachtet werden, die in der Regel von einer Quelle wie einer Liste, einem Array oder einem Dateisystem stammen und dann auf verschiedene Weise verarbeitet werden können.
 
-Streams in bieten viele Methoden, die es ermöglichen, Daten zu filtern, zu transformieren, zu sortieren und zu reduzieren. 
+Streams bieten viele Methoden, die es ermöglichen, Daten zu filtern, zu transformieren, zu sortieren und zu reduzieren. 
 
 Bei uns: Streams sind eine Aneinanderkettung von Lamdas, die auf einen Array oder eine Collection angewendet werden. 
 
