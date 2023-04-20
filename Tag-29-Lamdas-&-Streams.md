@@ -69,6 +69,7 @@ Bei uns: Streams sind eine Aneinanderkettung von Lamdas, die auf einen Array ode
 `List<String> names = Arrays.asList("Alice", "Bob", "Charlie", "David", "Emma", "Frank");`
 
 `List<String> result = names.stream()`
+
     `.filter(name -> name.length() > 4)` // Filtert Namen mit mehr als 4 Buchstaben
 
     `.map(name -> name.toUpperCase())` // Wandelt Namen in Großbuchstaben um
